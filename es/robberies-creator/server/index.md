@@ -1,10 +1,10 @@
 ---
 title: "Servidor"
-description: "Events del lado del servidor disponibles en Robberies Creator."
+description: "Events y funciones del lado del servidor disponibles en Robberies Creator."
 icon: "server"
 ---
 
-Esta página lista los events del **lado del servidor** disponibles en Robberies Creator.
+Esta página lista los events y las funciones del **lado del servidor** disponibles en Robberies Creator.
 
 <CardGroup cols={2}>
   <Card title="Robo iniciado" icon="play" href="/es/robberies-creator/server/heist-started">
@@ -21,5 +21,9 @@ Esta página lista los events del **lado del servidor** disponibles en Robberies
 
   <Card title="Alerta a la policía" icon="siren-on" href="/es/robberies-creator/server/police-alerted">
     Se activa una vez, en el servidor, cuando se alerta a la policía.
+  </Card>
+
+  <Card title="Permitir o rechazar un paso" icon="user-lock" href="/es/robberies-creator/server/can-player-do-heist-step">
+    Decide desde tu propio script quién puede usar un paso de un robo, por ejemplo solo una party.
   </Card>
 </CardGroup>

@@ -1,10 +1,10 @@
 ---
 title: "Serveur"
-description: "Events du côté serveur disponibles dans Robberies Creator."
+description: "Events et fonctions du côté serveur disponibles dans Robberies Creator."
 icon: "server"
 ---
 
-Cette page liste les events du **côté serveur** disponibles dans Robberies Creator.
+Cette page liste les events et les fonctions du **côté serveur** disponibles dans Robberies Creator.
 
 <CardGroup cols={2}>
   <Card title="Braquage démarré" icon="play" href="/fr/robberies-creator/server/heist-started">
@@ -21,5 +21,9 @@ Cette page liste les events du **côté serveur** disponibles dans Robberies Cre
 
   <Card title="Alerte police" icon="siren-on" href="/fr/robberies-creator/server/police-alerted">
     Se déclenche une fois, côté serveur, quand la police est alertée.
+  </Card>
+
+  <Card title="Autoriser ou refuser une étape" icon="user-lock" href="/fr/robberies-creator/server/can-player-do-heist-step">
+    Décide depuis ton propre script qui peut utiliser une étape d'un braquage, par exemple seulement une party.
   </Card>
 </CardGroup>

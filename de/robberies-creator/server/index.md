@@ -1,10 +1,10 @@
 ---
 title: "Server"
-description: "Server-seitige Events, die in Robberies Creator verfügbar sind."
+description: "Server-seitige Events und Funktionen, die in Robberies Creator verfügbar sind."
 icon: "server"
 ---
 
-Diese Seite listet die **server-seitigen** Events auf, die in Robberies Creator verfügbar sind.
+Diese Seite listet die **server-seitigen** Events und Funktionen auf, die in Robberies Creator verfügbar sind.
 
 <CardGroup cols={2}>
   <Card title="Heist gestartet" icon="play" href="/de/robberies-creator/server/heist-started">
@@ -21,5 +21,9 @@ Diese Seite listet die **server-seitigen** Events auf, die in Robberies Creator 
 
   <Card title="Polizei-Alarm" icon="siren-on" href="/de/robberies-creator/server/police-alerted">
     Wird einmalig server-seitig ausgelöst, wenn die Polizei alarmiert wird.
+  </Card>
+
+  <Card title="Schritt erlauben oder verweigern" icon="user-lock" href="/de/robberies-creator/server/can-player-do-heist-step">
+    Entscheide aus deinem eigenen Script, wer einen Heist-Schritt nutzen darf, zum Beispiel nur eine Party.
   </Card>
 </CardGroup>

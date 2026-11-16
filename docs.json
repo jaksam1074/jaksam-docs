@@ -1101,7 +1101,8 @@
                       "robberies-creator/server/heist-started",
                       "robberies-creator/server/heist-finished",
                       "robberies-creator/server/police-alerted",
-                      "robberies-creator/server/step-completed"
+                      "robberies-creator/server/step-completed",
+                      "robberies-creator/server/can-player-do-heist-step"
                     ],
                     "icon": "server"
                   }
@@ -2402,7 +2403,8 @@
                       "de/robberies-creator/server/heist-started",
                       "de/robberies-creator/server/heist-finished",
                       "de/robberies-creator/server/police-alerted",
-                      "de/robberies-creator/server/step-completed"
+                      "de/robberies-creator/server/step-completed",
+                      "de/robberies-creator/server/can-player-do-heist-step"
                     ]
                   }
                 ]
@@ -3702,7 +3704,8 @@
                       "es/robberies-creator/server/heist-started",
                       "es/robberies-creator/server/heist-finished",
                       "es/robberies-creator/server/police-alerted",
-                      "es/robberies-creator/server/step-completed"
+                      "es/robberies-creator/server/step-completed",
+                      "es/robberies-creator/server/can-player-do-heist-step"
                     ]
                   }
                 ]
@@ -5002,7 +5005,8 @@
                       "fr/robberies-creator/server/heist-started",
                       "fr/robberies-creator/server/heist-finished",
                       "fr/robberies-creator/server/police-alerted",
-                      "fr/robberies-creator/server/step-completed"
+                      "fr/robberies-creator/server/step-completed",
+                      "fr/robberies-creator/server/can-player-do-heist-step"
                     ]
                   }
                 ]
