@@ -7,6 +7,10 @@ icon: "hand-holding-dollar"
 This page lists the **selling** events available in Drugs Creator, one for each selling method.
 
 <CardGroup cols={2}>
+  <Card title="Change or block a sale" icon="sliders" href="/drugs-creator/server/sellings/change-or-block-a-sale">
+    Set the price of a sale from your own script, or cancel it, before the player gets paid.
+  </Card>
+
   <Card title="Sold to pusher" icon="user" href="/drugs-creator/server/sellings/sold-to-pusher">
     Triggered after a player sells to a pusher.
   </Card>

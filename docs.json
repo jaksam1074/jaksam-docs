@@ -783,6 +783,7 @@
                         "group": "Sellings",
                         "root": "drugs-creator/server/sellings/index",
                         "pages": [
+                          "drugs-creator/server/sellings/change-or-block-a-sale",
                           "drugs-creator/server/sellings/sold-to-pusher",
                           "drugs-creator/server/sellings/sold-in-boat",
                           "drugs-creator/server/sellings/sold-in-plane",
@@ -2086,6 +2087,7 @@
                         "root": "de/drugs-creator/server/sellings/index",
                         "icon": "hands-usd",
                         "pages": [
+                          "de/drugs-creator/server/sellings/change-or-block-a-sale",
                           "de/drugs-creator/server/sellings/sold-to-pusher",
                           "de/drugs-creator/server/sellings/sold-in-boat",
                           "de/drugs-creator/server/sellings/sold-in-plane",
@@ -3387,6 +3389,7 @@
                         "root": "es/drugs-creator/server/sellings/index",
                         "icon": "hands-usd",
                         "pages": [
+                          "es/drugs-creator/server/sellings/change-or-block-a-sale",
                           "es/drugs-creator/server/sellings/sold-to-pusher",
                           "es/drugs-creator/server/sellings/sold-in-boat",
                           "es/drugs-creator/server/sellings/sold-in-plane",
@@ -4688,6 +4691,7 @@
                         "root": "fr/drugs-creator/server/sellings/index",
                         "icon": "hands-usd",
                         "pages": [
+                          "fr/drugs-creator/server/sellings/change-or-block-a-sale",
                           "fr/drugs-creator/server/sellings/sold-to-pusher",
                           "fr/drugs-creator/server/sellings/sold-in-boat",
                           "fr/drugs-creator/server/sellings/sold-in-plane",

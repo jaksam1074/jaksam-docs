@@ -7,6 +7,10 @@ icon: "hand-holding-dollar"
 Cette page liste les events de **vente** disponibles dans Drugs Creator, un pour chaque méthode de vente.
 
 <CardGroup cols={2}>
+  <Card title="Modifier ou bloquer une vente" icon="sliders" href="/fr/drugs-creator/server/sellings/change-or-block-a-sale">
+    Fixe le prix d'une vente depuis ton propre script, ou annule-la, avant que le joueur soit payé.
+  </Card>
+
   <Card title="Sold to pusher" icon="user" href="/fr/drugs-creator/server/sellings/sold-to-pusher">
     Déclenché après qu'un joueur vende à un pusher.
   </Card>

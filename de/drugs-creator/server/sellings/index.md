@@ -7,6 +7,10 @@ icon: "hand-holding-dollar"
 Diese Seite listet die **Verkaufs-Events** auf, die in Drugs Creator verfügbar sind, eines pro Verkaufsmethode.
 
 <CardGroup cols={2}>
+  <Card title="Verkauf ändern oder blockieren" icon="sliders" href="/de/drugs-creator/server/sellings/change-or-block-a-sale">
+    Lege den Preis eines Verkaufs mit deinem eigenen Script fest oder brich ihn ab, bevor der Spieler bezahlt wird.
+  </Card>
+
   <Card title="An Pusher verkauft" icon="user" href="/de/drugs-creator/server/sellings/sold-to-pusher">
     Wird ausgelöst, nachdem ein Spieler an einen Pusher verkauft hat.
   </Card>
