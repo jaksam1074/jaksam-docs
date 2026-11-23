@@ -14,7 +14,7 @@ Los tamaños cuentan en el inventario del jugador, maleteros, guanteras, almacen
 
 1. Abre `/inventory` y ve a **Objetos**
 2. Haz clic en el objeto para editarlo
-3. En **Tamaño en la cuadrícula**, elige el **Ancho** y el **Alto** en casillas
+3. En **Tamaño en la cuadrícula**, haz clic en la casilla donde termina el objeto: la zona coloreada desde la esquina superior izquierda es su tamaño
 4. Haz clic en **Guardar**
 
 1 x 1 es un objeto normal. El cambio se aplica al momento, también a los objetos que los jugadores ya tienen.

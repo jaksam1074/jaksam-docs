@@ -14,7 +14,7 @@ Sizes count in the player inventory, trunks, gloveboxes, stashes and backpacks. 
 
 1. Open `/inventory` and go to **Items**
 2. Click the item to edit it
-3. In **Size in the grid**, choose the **Width** and the **Height** in cells
+3. In **Size in the grid**, click the cell where the item ends: the coloured area from the top-left corner is its size
 4. Click **Save**
 
 1 x 1 is a normal item. The change applies right away, also to the items players already have.

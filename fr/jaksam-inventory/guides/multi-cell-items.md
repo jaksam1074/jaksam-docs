@@ -14,7 +14,7 @@ Les tailles comptent dans l'inventaire du joueur, les coffres, les boîtes à ga
 
 1. Ouvre `/inventory` et va dans **Objets**
 2. Clique sur l'objet pour le modifier
-3. Dans **Taille dans la grille**, choisis la **Largeur** et la **Hauteur** en cases
+3. Dans **Taille dans la grille**, clique sur la case où l'objet se termine : la zone colorée depuis le coin en haut à gauche est sa taille
 4. Clique sur **Enregistrer**
 
 1 x 1 est un objet normal. Le changement s'applique tout de suite, y compris aux objets que les joueurs possèdent déjà.

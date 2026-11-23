@@ -14,7 +14,7 @@ Größen gelten im Spielerinventar, in Kofferräumen, Handschuhfächern, Lagern 
 
 1. Öffne `/inventory` und gehe zu **Gegenstände**
 2. Klicke auf den Gegenstand, um ihn zu bearbeiten
-3. Wähle unter **Größe im Raster** die **Breite** und die **Höhe** in Feldern
+3. Klicke unter **Größe im Raster** auf das Feld, an dem der Gegenstand endet: der farbige Bereich ab der linken oberen Ecke ist seine Größe
 4. Klicke auf **Speichern**
 
 1 x 1 ist ein normaler Gegenstand. Die Änderung gilt sofort, auch für Gegenstände, die Spieler bereits besitzen.
