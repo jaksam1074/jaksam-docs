@@ -12,7 +12,7 @@ Größen gelten im Spielerinventar, in Kofferräumen, Handschuhfächern, Lagern 
 
 ### Im Spiel
 
-1. Öffne `/inventory` und gehe zu **Items**
+1. Öffne `/inventory` und gehe zu **Gegenstände**
 2. Klicke auf den Gegenstand, um ihn zu bearbeiten
 3. Wähle unter **Größe im Raster** die **Breite** und die **Höhe** in Feldern
 4. Klicke auf **Speichern**
@@ -52,11 +52,12 @@ exports['jaksam_inventory']:registerItem('big_crate', {
 - **Vorschau**: beim Ziehen zeigt ein grüner Bereich, wohin der Gegenstand käme, ein roter, dass er dort nicht passt
 - **Auf einem großen Gegenstand ablegen**: jedes seiner Felder wirkt wie der Gegenstand selbst, zum Stapeln, Tauschen, Einlegen in einen Rucksack oder Anbringen eines Waffenaufsatzes
 - **Tauschen**: zwei Gegenstände tauschen nur, wenn jeder dort passt, wo der andere war
-- **Hotbar**: solange die Hotbar aktiv ist, nimmt die erste Reihe des Spielerinventars (Slots 1 bis 5) nur einfeldrige Gegenstände auf, da jede Hotbar-Taste einen Slot verwendet
+- **Hotbar**: ein großer Gegenstand in der ersten Reihe des Spielerinventars funktioniert mit der Hotbar-Taste seines linken oberen Feldes, die Tasten der anderen Felder, die er belegt, bleiben leer
 - **Gewicht**: zählt wie bisher, die Größe ist eine zusätzliche Grenze
 
 ## Gut zu wissen
 
-- **Größe später ändern**: Gegenstände, die nicht mehr passen, ziehen von selbst an den ersten freien Platz. Ist kein Platz frei, bleiben sie, wo sie sind, und werden nie gelöscht, bis der Spieler Platz schafft
+- **Größe später ändern**: Gegenstände, die nicht mehr passen, ziehen von selbst an den ersten freien Platz. Ist kein Platz frei, bleiben sie als ein Feld in ihrem Slot und werden nie gelöscht, bis der Spieler sie auf einen freien Bereich zieht
 - **Grenzen**: ein Gegenstand ist höchstens so breit wie das Raster (5 Felder). Gegenstände drehen sich nicht
+- **Kleine Inventare**: ein Gegenstand passt nur in ein Inventar mit genug Reihen. Ein Rucksack mit 4 Slots oder ein Motorradkofferraum mit 5 hat eine Reihe, dort passt nichts, das höher als 1 ist: gib ihnen mehr Slots oder halte solche Gegenstände 1 hoch
 - **Für Entwickler**: ein Gegenstand wird weiterhin in einem Slot gespeichert, seinem linken oberen Feld, Exports liefern also dieselben Daten wie bisher. `canCarryItem` zählt den freien Platz für die ganze Größe, und `addItem` mit einem Slot, in den der Gegenstand nicht passt, legt ihn an den ersten Platz, an dem er passt

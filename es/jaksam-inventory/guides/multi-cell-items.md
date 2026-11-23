@@ -12,7 +12,7 @@ Los tamaños cuentan en el inventario del jugador, maleteros, guanteras, almacen
 
 ### Desde el juego
 
-1. Abre `/inventory` y ve a **Items**
+1. Abre `/inventory` y ve a **Objetos**
 2. Haz clic en el objeto para editarlo
 3. En **Tamaño en la cuadrícula**, elige el **Ancho** y el **Alto** en casillas
 4. Haz clic en **Guardar**
@@ -52,11 +52,12 @@ exports['jaksam_inventory']:registerItem('big_crate', {
 - **Vista previa**: al arrastrar, una zona verde muestra dónde iría el objeto, una roja que ahí no cabe
 - **Soltar sobre un objeto grande**: cualquiera de sus casillas funciona como el propio objeto, para apilar, intercambiar, meter algo en una mochila o montar un accesorio de arma
 - **Intercambios**: dos objetos se intercambian solo si cada uno cabe donde estaba el otro
-- **Hotbar**: mientras la hotbar está activa, la primera fila del inventario del jugador (casillas 1 a 5) solo acepta objetos de una casilla, ya que cada tecla de la hotbar usa una casilla
+- **Hotbar**: un objeto grande en la primera fila del inventario del jugador funciona con la tecla de la hotbar de su casilla superior izquierda, las teclas de las demás casillas que ocupa quedan vacías
 - **Peso**: cuenta como antes, el tamaño es un límite más
 
 ## Conviene saber
 
-- **Cambiar un tamaño después**: los objetos que ya no caben donde están se mueven solos al primer sitio libre. Si no hay espacio, se quedan donde están y nunca se borran, hasta que el jugador libere espacio
+- **Cambiar un tamaño después**: los objetos que ya no caben donde están se mueven solos al primer sitio libre. Si no hay espacio, se quedan en su casilla mostrados como una sola casilla y nunca se borran, hasta que el jugador los mueva a una zona libre
 - **Límites**: un objeto puede ser como máximo tan ancho como la cuadrícula (5 casillas). Los objetos no giran
+- **Inventarios pequeños**: un objeto solo cabe en un inventario con filas suficientes. Una mochila de 4 casillas o el maletero de una moto con 5 tienen una fila, ahí no cabe nada de más de 1 de alto: dales más casillas o deja esos objetos con 1 de alto
 - **Para desarrolladores**: un objeto se sigue guardando en una sola casilla, la superior izquierda, así que los exports devuelven los mismos datos que antes. `canCarryItem` cuenta el espacio libre para todo el tamaño, y `addItem` con una casilla donde el objeto no cabe lo pone en el primer sitio donde sí cabe

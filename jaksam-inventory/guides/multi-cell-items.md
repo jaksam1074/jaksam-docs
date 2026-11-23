@@ -52,11 +52,12 @@ exports['jaksam_inventory']:registerItem('big_crate', {
 - **Preview**: while dragging, a green area shows where the item would go, a red one that it does not fit there
 - **Dropping on a big item**: any of its cells works like dropping on the item itself, to stack, swap, put something in a backpack or attach a weapon component
 - **Swaps**: two items swap only if each one fits where the other was
-- **Hotbar**: while the hotbar is enabled, the first row of the player inventory (slots 1 to 5) only takes one-cell items, since each hotbar key uses one slot
+- **Hotbar**: a big item in the first row of the player inventory works with the hotbar key of its top-left cell, the keys of the other cells it covers stay empty
 - **Weight**: it counts as before, the size is an extra limit
 
 ## Good to know
 
-- **Changing a size later**: items that no longer fit where they are move by themselves to the first free place. If there is no room, they stay where they are and are never deleted, until the player frees some space
+- **Changing a size later**: items that no longer fit where they are move by themselves to the first free place. If there is no room, they stay in their slot shown as one cell and are never deleted, until the player moves them to a free area
 - **Limits**: an item can be at most as wide as the grid (5 cells). Items do not rotate
+- **Small inventories**: an item only fits in an inventory with enough rows. A backpack with 4 slots or a motorcycle trunk with 5 has one row, so nothing taller than 1 fits there: give them more slots or keep those items 1 tall
 - **For developers**: an item is still stored in one slot, its top-left cell, so exports return the same data as before. `canCarryItem` counts the free room for the whole size, and `addItem` with a slot where the item does not fit puts it in the first place where it does

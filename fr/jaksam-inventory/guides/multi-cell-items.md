@@ -12,7 +12,7 @@ Les tailles comptent dans l'inventaire du joueur, les coffres, les boîtes à ga
 
 ### En jeu
 
-1. Ouvre `/inventory` et va dans **Items**
+1. Ouvre `/inventory` et va dans **Objets**
 2. Clique sur l'objet pour le modifier
 3. Dans **Taille dans la grille**, choisis la **Largeur** et la **Hauteur** en cases
 4. Clique sur **Enregistrer**
@@ -52,11 +52,12 @@ exports['jaksam_inventory']:registerItem('big_crate', {
 - **Aperçu** : pendant le déplacement, une zone verte montre où l'objet irait, une zone rouge qu'il ne rentre pas
 - **Lâcher sur un gros objet** : chacune de ses cases agit comme l'objet lui-même, pour empiler, échanger, ranger quelque chose dans un sac ou monter un accessoire d'arme
 - **Échanges** : deux objets s'échangent seulement si chacun rentre à la place de l'autre
-- **Hotbar** : tant que la hotbar est activée, la première rangée de l'inventaire du joueur (cases 1 à 5) n'accepte que des objets d'une case, car chaque touche de la hotbar utilise une case
+- **Hotbar** : un gros objet dans la première rangée de l'inventaire du joueur fonctionne avec la touche de hotbar de sa case en haut à gauche, les touches des autres cases qu'il couvre restent vides
 - **Poids** : il compte comme avant, la taille est une limite en plus
 
 ## Bon à savoir
 
-- **Changer une taille plus tard** : les objets qui ne rentrent plus là où ils sont se déplacent seuls vers la première place libre. S'il n'y a pas de place, ils restent où ils sont et ne sont jamais supprimés, jusqu'à ce que le joueur fasse de la place
+- **Changer une taille plus tard** : les objets qui ne rentrent plus là où ils sont se déplacent seuls vers la première place libre. S'il n'y a pas de place, ils restent dans leur case affichés sur une seule case et ne sont jamais supprimés, jusqu'à ce que le joueur les déplace vers une zone libre
 - **Limites** : un objet peut être au plus aussi large que la grille (5 cases). Les objets ne pivotent pas
+- **Petits inventaires** : un objet ne rentre que dans un inventaire avec assez de rangées. Un sac de 4 cases ou le coffre d'une moto de 5 n'ont qu'une rangée, rien de plus haut que 1 n'y rentre : donne-leur plus de cases ou garde ces objets à 1 de haut
 - **Pour les développeurs** : un objet est toujours enregistré dans une seule case, celle en haut à gauche, les exports renvoient donc les mêmes données qu'avant. `canCarryItem` compte la place libre pour toute la taille, et `addItem` avec une case où l'objet ne rentre pas le place au premier endroit où il rentre
