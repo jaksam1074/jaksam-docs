@@ -10,7 +10,6 @@ La instalación del script es extremadamente sencilla.
 
 - **ESX** o **QBCore**
 - El [script de lockpicking](https://github.com/baguscodestudio/lockpick) de [baguscodestudio](https://github.com/baguscodestudio/lockpick)
-- En QBCore, el script [`menu_default`](https://drive.google.com/file/d/1Ezz-d50NIKQZeZJ-RgyclvNG7qC4Nfu8/view?usp=sharing)
 
 <Danger>
   **NO** uses FileZilla para subir los archivos, de lo contrario el script **NO** funcionará.
@@ -61,9 +60,6 @@ La instalación del script es extremadamente sencilla.
       <Step title="Script de lockpicking">
         Descarga e inicia el [script de lockpicking](https://github.com/baguscodestudio/lockpick) _(créditos a [baguscodestudio](https://github.com/baguscodestudio/lockpick))_.
       </Step>
-      <Step title="Instalar menu_default">
-        Descarga y extrae el script [menu_default](https://drive.google.com/file/d/1Ezz-d50NIKQZeZJ-RgyclvNG7qC4Nfu8/view?usp=sharing) en tus resources, **sin renombrarlo**, y añádelo a tu inicio automático (ejemplo: `server.cfg`).
-      </Step>
     </Steps>
 
     ### Añadir los items — Opcional
@@ -77,6 +73,9 @@ La instalación del script es extremadamente sencilla.
     ['vehicle_alarm_3'] = {['name'] = 'vehicle_alarm_3', ['label'] = 'Vehicle alarm level 3', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Vehicle alarm level 3'},
     ['vehicle_alarm_4'] = {['name'] = 'vehicle_alarm_4', ['label'] = 'Vehicle alarm level 4', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Vehicle alarm level 4'},
     ['vehicle_transfer_contract'] = {['name'] = 'vehicle_transfer_contract', ['label'] = 'Vehicle transfer contract', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Used to sell your vehicle to someone'},
+    ['vehicle_key'] = {['name'] = 'vehicle_key', ['label'] = 'Car key', ['weight'] = 100, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = true, ['useable'] = false, ['shouldClose'] = false, ['combinable'] = nil, ['description'] = 'The key of one vehicle, its plate is written on it'},
+    ['key_relay'] = {['name'] = 'key_relay', ['label'] = 'Relay device', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Captures the signal of a keyless car when its owner locks or unlocks it'},
+    ['signal_blocker'] = {['name'] = 'signal_blocker', ['label'] = 'Signal blocker', ['weight'] = 200, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = false, ['shouldClose'] = false, ['combinable'] = nil, ['description'] = 'Keeps a relay device from capturing your car key'},
     ```
 
     <Frame caption="Captura de ejemplo">
