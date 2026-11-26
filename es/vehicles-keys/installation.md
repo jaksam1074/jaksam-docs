@@ -33,18 +33,6 @@ La instalación del script es extremadamente sencilla.
         Descarga e inicia el [script de lockpicking](https://github.com/baguscodestudio/lockpick) _(créditos a [baguscodestudio](https://github.com/baguscodestudio/lockpick))_.
       </Step>
     </Steps>
-
-    ### Añadir los items — Opcional
-
-    Para añadir los items ya preparados, solo tienes que ejecutar el archivo `vehicles_keys/sql/items_limit.sql` **o** `vehicles_keys/sql/items_weight.sql`, dependiendo de si tu servidor usa limit o weight.
-
-    <Info>
-      La última versión de ESX usa **weight**.
-    </Info>
-
-    <Danger>
-      Si no funciona, asegúrate de usar la última versión oficial de ESX con las dependencias requeridas.
-    </Danger>
   </Tab>
   <Tab title="QBCore">
     <Steps>
@@ -61,26 +49,223 @@ La instalación del script es extremadamente sencilla.
         Descarga e inicia el [script de lockpicking](https://github.com/baguscodestudio/lockpick) _(créditos a [baguscodestudio](https://github.com/baguscodestudio/lockpick))_.
       </Step>
     </Steps>
+  </Tab>
+</Tabs>
 
-    ### Añadir los items — Opcional
+## Items
 
-    Para añadir los items nuevos, edita el archivo `qb-core/shared/items.lua` y añade el siguiente código al final de la tabla:
+Los items solo hacen falta para las funciones que los usan. El relay, el bloqueador de señal, el key emulator, el key programmer y la llave virgen son de funciones **desactivadas por defecto** (Settings > Relay attack, Key emulator, Key cloning).
+
+| Item | Para qué sirve |
+|---|---|
+| `vehicle_alarm_1` | Alarma para tu propio coche: solo sirena |
+| `vehicle_alarm_2` | Sirena, y el dueño recibe un aviso cuando le roban el coche |
+| `vehicle_alarm_3` | Como el nivel 2, y el dueño ve el coche en el mapa durante un rato |
+| `vehicle_alarm_4` | Como el nivel 3, y además se avisa a la policía |
+| `vehicle_transfer_contract` | Necesario para vender un coche a otro jugador |
+| `vehicle_key` | La llave de un coche, solo con **Settings > Keys are inventory items** activado |
+| `key_relay` | Dispositivo del ladrón: capta la señal de la llave cuando un dueño cierra o abre su coche keyless cerca |
+| `signal_blocker` | Protección del dueño: quien lo lleva encima no puede ser captado por un relay |
+| `key_emulator` | Dispositivo del ladrón: abre un coche cerrado sin romper el cristal |
+| `key_programmer` | Herramienta del ladrón: copia la llave del coche en el que está sentado en una llave virgen |
+| `blank_key` | El key programmer la gasta al escribir una copia |
+
+<Tabs>
+  <Tab title="jaksam inventory">
+    Añade estas entradas a `jaksam_inventory_data/items.lua`, dentro de la tabla después de `return { }`, y reinicia el inventario:
 
     ```lua
-    -- Items de Vehicles Keys
-    ['vehicle_alarm_1'] = {['name'] = 'vehicle_alarm_1', ['label'] = 'Vehicle alarm level 1', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Vehicle alarm level 1'},
-    ['vehicle_alarm_2'] = {['name'] = 'vehicle_alarm_2', ['label'] = 'Vehicle alarm level 2', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Vehicle alarm level 2'},
-    ['vehicle_alarm_3'] = {['name'] = 'vehicle_alarm_3', ['label'] = 'Vehicle alarm level 3', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Vehicle alarm level 3'},
-    ['vehicle_alarm_4'] = {['name'] = 'vehicle_alarm_4', ['label'] = 'Vehicle alarm level 4', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Vehicle alarm level 4'},
-    ['vehicle_transfer_contract'] = {['name'] = 'vehicle_transfer_contract', ['label'] = 'Vehicle transfer contract', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Used to sell your vehicle to someone'},
-    ['vehicle_key'] = {['name'] = 'vehicle_key', ['label'] = 'Car key', ['weight'] = 100, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = true, ['useable'] = false, ['shouldClose'] = false, ['combinable'] = nil, ['description'] = 'The key of one vehicle, its plate is written on it'},
-    ['key_relay'] = {['name'] = 'key_relay', ['label'] = 'Relay device', ['weight'] = 500, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Captures the signal of a keyless car when its owner locks or unlocks it'},
-    ['signal_blocker'] = {['name'] = 'signal_blocker', ['label'] = 'Signal blocker', ['weight'] = 200, ['type'] = 'item', ['image'] = 'your_image.png', ['unique'] = false, ['useable'] = false, ['shouldClose'] = false, ['combinable'] = nil, ['description'] = 'Keeps a relay device from capturing your car key'},
+    ['vehicle_alarm_1'] = {
+        label = 'Vehicle alarm level 1',
+        weight = 0.5,
+        stackable = true,
+        close = true,
+        description = 'Install it on your car: a siren goes off when someone breaks in',
+    },
+    ['vehicle_alarm_2'] = {
+        label = 'Vehicle alarm level 2',
+        weight = 0.5,
+        stackable = true,
+        close = true,
+        description = 'Install it on your car: a siren, and you get a warning when it is stolen',
+    },
+    ['vehicle_alarm_3'] = {
+        label = 'Vehicle alarm level 3',
+        weight = 0.5,
+        stackable = true,
+        close = true,
+        description = 'Install it on your car: a siren, a warning and your car shown on the map',
+    },
+    ['vehicle_alarm_4'] = {
+        label = 'Vehicle alarm level 4',
+        weight = 0.5,
+        stackable = true,
+        close = true,
+        description = 'Install it on your car: a siren, a warning, your car on the map and the police called',
+    },
+    ['vehicle_transfer_contract'] = {
+        label = 'Vehicle transfer contract',
+        weight = 0.01,
+        stackable = true,
+        close = true,
+        description = 'Use it to sell one of your cars to another player',
+    },
+    ['vehicle_key'] = {
+        label = 'Car key',
+        weight = 0.05,
+        stackable = false,
+        close = true,
+        description = 'Opens and starts the car with this plate',
+    },
+    ['key_relay'] = {
+        label = 'Relay device',
+        weight = 0.2,
+        stackable = true,
+        close = true,
+        description = 'Turn it on near a car owner: it catches their key signal when they lock or unlock',
+    },
+    ['signal_blocker'] = {
+        label = 'Signal blocker',
+        weight = 0.2,
+        stackable = true,
+        close = true,
+        description = 'Keep it with you and thieves cannot catch your key signal',
+    },
+    ['key_emulator'] = {
+        label = 'Key emulator',
+        weight = 0.3,
+        stackable = true,
+        close = true,
+        description = 'Use it next to a locked car to open it without breaking a window',
+    },
+    ['key_programmer'] = {
+        label = 'Key programmer',
+        weight = 0.5,
+        stackable = true,
+        close = true,
+        description = 'Use it inside a car to copy its key onto a blank key',
+    },
+    ['blank_key'] = {
+        label = 'Blank car key',
+        weight = 0.05,
+        stackable = true,
+        close = true,
+        description = 'An empty car key, ready to be written with a key programmer',
+    },
     ```
 
-    <Frame caption="Captura de ejemplo">
-      ![QBCore Vehicles Keys items example](/images/qb_core_vehicles_keys_items.png)
-    </Frame>
+    Copia las imágenes de `vehicles_keys/images/` a `jaksam_inventory_data/_images/`.
+  </Tab>
+  <Tab title="ox_inventory">
+    Añade esto a `ox_inventory/data/items.lua`. **Qbox** usa ox_inventory, así que esta pestaña vale también para Qbox:
+
+    ```lua
+    ['vehicle_alarm_1'] = {
+        label = 'Vehicle alarm level 1',
+        weight = 500,
+        stack = true,
+        close = true,
+        description = 'Install it on your car: a siren goes off when someone breaks in',
+    },
+    ['vehicle_alarm_2'] = {
+        label = 'Vehicle alarm level 2',
+        weight = 500,
+        stack = true,
+        close = true,
+        description = 'Install it on your car: a siren, and you get a warning when it is stolen',
+    },
+    ['vehicle_alarm_3'] = {
+        label = 'Vehicle alarm level 3',
+        weight = 500,
+        stack = true,
+        close = true,
+        description = 'Install it on your car: a siren, a warning and your car shown on the map',
+    },
+    ['vehicle_alarm_4'] = {
+        label = 'Vehicle alarm level 4',
+        weight = 500,
+        stack = true,
+        close = true,
+        description = 'Install it on your car: a siren, a warning, your car on the map and the police called',
+    },
+    ['vehicle_transfer_contract'] = {
+        label = 'Vehicle transfer contract',
+        weight = 10,
+        stack = true,
+        close = true,
+        description = 'Use it to sell one of your cars to another player',
+    },
+    ['vehicle_key'] = {
+        label = 'Car key',
+        weight = 50,
+        stack = false,
+        close = true,
+        description = 'Opens and starts the car with this plate',
+    },
+    ['key_relay'] = {
+        label = 'Relay device',
+        weight = 200,
+        stack = true,
+        close = true,
+        description = 'Turn it on near a car owner: it catches their key signal when they lock or unlock',
+    },
+    ['signal_blocker'] = {
+        label = 'Signal blocker',
+        weight = 200,
+        stack = true,
+        close = true,
+        description = 'Keep it with you and thieves cannot catch your key signal',
+    },
+    ['key_emulator'] = {
+        label = 'Key emulator',
+        weight = 300,
+        stack = true,
+        close = true,
+        description = 'Use it next to a locked car to open it without breaking a window',
+    },
+    ['key_programmer'] = {
+        label = 'Key programmer',
+        weight = 500,
+        stack = true,
+        close = true,
+        description = 'Use it inside a car to copy its key onto a blank key',
+    },
+    ['blank_key'] = {
+        label = 'Blank car key',
+        weight = 50,
+        stack = true,
+        close = true,
+        description = 'An empty car key, ready to be written with a key programmer',
+    },
+    ```
+
+    Copia las imágenes de `vehicles_keys/images/` a `ox_inventory/web/images/`.
+  </Tab>
+  <Tab title="ESX">
+    Ejecuta `vehicles_keys/sql/items_limit.sql` **o** `vehicles_keys/sql/items_weight.sql` en tu base de datos, según si tu servidor usa límite o peso.
+
+    <Info>
+      La última versión de ESX usa **peso**.
+    </Info>
+  </Tab>
+  <Tab title="QBCore">
+    Añade esto al final de la tabla en `qb-core/shared/items.lua`:
+
+    ```lua
+    ['vehicle_alarm_1'] = {['name'] = 'vehicle_alarm_1', ['label'] = 'Vehicle alarm level 1', ['weight'] = 500, ['type'] = 'item', ['image'] = 'vehicle_alarm_1.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Install it on your car: a siren goes off when someone breaks in'},
+    ['vehicle_alarm_2'] = {['name'] = 'vehicle_alarm_2', ['label'] = 'Vehicle alarm level 2', ['weight'] = 500, ['type'] = 'item', ['image'] = 'vehicle_alarm_2.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Install it on your car: a siren, and you get a warning when it is stolen'},
+    ['vehicle_alarm_3'] = {['name'] = 'vehicle_alarm_3', ['label'] = 'Vehicle alarm level 3', ['weight'] = 500, ['type'] = 'item', ['image'] = 'vehicle_alarm_3.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Install it on your car: a siren, a warning and your car shown on the map'},
+    ['vehicle_alarm_4'] = {['name'] = 'vehicle_alarm_4', ['label'] = 'Vehicle alarm level 4', ['weight'] = 500, ['type'] = 'item', ['image'] = 'vehicle_alarm_4.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Install it on your car: a siren, a warning, your car on the map and the police called'},
+    ['vehicle_transfer_contract'] = {['name'] = 'vehicle_transfer_contract', ['label'] = 'Vehicle transfer contract', ['weight'] = 10, ['type'] = 'item', ['image'] = 'vehicle_transfer_contract.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Use it to sell one of your cars to another player'},
+    ['vehicle_key'] = {['name'] = 'vehicle_key', ['label'] = 'Car key', ['weight'] = 50, ['type'] = 'item', ['image'] = 'vehicle_key.png', ['unique'] = true, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Opens and starts the car with this plate'},
+    ['key_relay'] = {['name'] = 'key_relay', ['label'] = 'Relay device', ['weight'] = 200, ['type'] = 'item', ['image'] = 'key_relay.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Turn it on near a car owner: it catches their key signal when they lock or unlock'},
+    ['signal_blocker'] = {['name'] = 'signal_blocker', ['label'] = 'Signal blocker', ['weight'] = 200, ['type'] = 'item', ['image'] = 'signal_blocker.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Keep it with you and thieves cannot catch your key signal'},
+    ['key_emulator'] = {['name'] = 'key_emulator', ['label'] = 'Key emulator', ['weight'] = 300, ['type'] = 'item', ['image'] = 'key_emulator.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Use it next to a locked car to open it without breaking a window'},
+    ['key_programmer'] = {['name'] = 'key_programmer', ['label'] = 'Key programmer', ['weight'] = 500, ['type'] = 'item', ['image'] = 'key_programmer.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'Use it inside a car to copy its key onto a blank key'},
+    ['blank_key'] = {['name'] = 'blank_key', ['label'] = 'Blank car key', ['weight'] = 50, ['type'] = 'item', ['image'] = 'blank_key.png', ['unique'] = false, ['useable'] = true, ['shouldClose'] = true, ['combinable'] = nil, ['description'] = 'An empty car key, ready to be written with a key programmer'},
+    ```
+
+    Copia las imágenes de `vehicles_keys/images/` a `qb-inventory/html/images/` (o a la carpeta de imágenes de tu inventario).
   </Tab>
 </Tabs>
 
