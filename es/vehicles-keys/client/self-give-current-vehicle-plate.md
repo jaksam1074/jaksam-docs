@@ -4,7 +4,7 @@ description: "Date a ti mismo las llaves del vehículo que estás conduciendo ac
 icon: "car-side"
 ---
 
-Este evento hace lo mismo que [Self give vehicle plate](/es/vehicles-keys/client/self-give-vehicle-plate), pero es incluso más fácil ya que no requiere ningún parámetro — es solo una línea para copiar y pegar.
+Este evento hace lo mismo que [Self give vehicle plate](/es/vehicles-keys/client/self-give-vehicle-plate), pero es incluso más fácil ya que no requiere ningún parámetro: es solo una línea para copiar y pegar.
 
 Activar este evento encontrará automáticamente el vehículo que está conduciendo el jugador local y le dará sus llaves.
 
@@ -28,3 +28,7 @@ RegisterNetEvent("driving_school:test_started", function()
     TriggerServerEvent("vehicles_keys:selfGiveCurrentVehicleKeys")
 end)
 ```
+
+## Llave virtual u objeto
+
+Da una llave **temporal**. Este evento es también el que usa el script para las llaves encontradas al registrar un coche: con **Las llaves encontradas al registrar un coche son objetos** activado (consulta [Llaves como objetos del inventario](/es/vehicles-keys/guides/keys-as-items)), el jugador recibe un **objeto llave** que deja de funcionar en el próximo reinicio, y nada si ya tiene una llave de ese coche. Si no, es una llave virtual.

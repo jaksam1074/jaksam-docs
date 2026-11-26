@@ -4,7 +4,7 @@ description: "Gib dir selbst die Schlüssel des Fahrzeugs, das du gerade fährst
 icon: "car-side"
 ---
 
-Dieses Event macht dasselbe wie [Fahrzeug-Kennzeichen selbst geben](/de/vehicles-keys/client/self-give-vehicle-plate), ist aber noch einfacher, da es keinen Parameter benötigt — es ist einfach eine Copy-Paste-Zeile.
+Dieses Event macht dasselbe wie [Fahrzeug-Kennzeichen selbst geben](/de/vehicles-keys/client/self-give-vehicle-plate), ist aber noch einfacher, da es keinen Parameter benötigt: es ist einfach eine Copy-Paste-Zeile.
 
 Das Auslösen dieses Events findet automatisch das Fahrzeug, das der lokale Spieler fährt, und gibt ihm dessen Schlüssel.
 
@@ -28,3 +28,7 @@ RegisterNetEvent("driving_school:test_started", function()
     TriggerServerEvent("vehicles_keys:selfGiveCurrentVehicleKeys")
 end)
 ```
+
+## Virtueller Schlüssel oder Item
+
+Es gibt einen **temporären** Schlüssel. Dieses Event benutzt das Script auch für Schlüssel, die beim Durchsuchen eines Autos gefunden werden: mit **Beim Durchsuchen eines Autos gefundene Schlüssel sind Gegenstände** (siehe [Schlüssel als Inventar-Items](/de/vehicles-keys/guides/keys-as-items)) bekommt der Spieler ein **Schlüssel-Item**, das beim nächsten Neustart nicht mehr funktioniert, und nichts, wenn er schon einen Schlüssel dieses Autos hat. Sonst ist es ein virtueller Schlüssel.

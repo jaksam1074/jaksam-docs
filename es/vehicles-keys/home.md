@@ -27,8 +27,12 @@ Esta es la documentación oficial de **Vehicles Keys**.
     Instala y pon en marcha Vehicles Keys en tu servidor.
   </Card>
 
-  <Card title="Guías" icon="book-open" href="/es/vehicles-keys/how-to-give-keys-with-car-command">
-    Dar llaves con el comando de coche, arreglar el puenteo y otras guías.
+  <Card title="Guías" icon="book-open" href="/es/vehicles-keys/guides/remote-and-keys-list">
+    El mando, las copias de las llaves, el puente, las alarmas, los coches keyless y todas las herramientas de robo, para admins y jugadores.
+  </Card>
+
+  <Card title="Garajes y concesionarios" icon="warehouse" href="/es/vehicles-keys/integrations/garages-and-dealerships">
+    Haz que tu garaje y tu tienda de vehículos den las llaves correctas.
   </Card>
 
   <Card title="FAQ" icon="circle-question" href="/es/vehicles-keys/faq">

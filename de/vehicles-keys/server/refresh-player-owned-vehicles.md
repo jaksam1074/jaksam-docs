@@ -26,3 +26,11 @@ RegisterNetEvent("vehicle_shop:playerBoughtVehicle", function(playerId, plate)
     exports["vehicles_keys"]:refreshPlayerOwnedVehicles(playerId)
 end)
 ```
+
+## Virtueller Schlüssel oder Item
+
+Die Schlüssel eigener Autos sind immer **virtuell**, auch mit [Schlüssel sind Inventargegenstände](/de/vehicles-keys/guides/keys-as-items). Niemand kann sie stehlen.
+
+<Tip>
+  Mit `CONTINUOUSLY_REFRESH_PLAYERS_OWNED_VEHICLES = true` (der Standard, in `integrations/sv_integrations.lua`) bekommt ein Auto, das zur Tabelle hinzugefügt wird, seine Schlüssel von selbst in 1 bis 3 Sekunden. Dieser Export wird trotzdem gebraucht, wenn ein Auto den Besitzer wechselt, weil die Zeile der Tabelle geändert und nicht hinzugefügt wird. Siehe [Garagen und Autohäuser](/de/vehicles-keys/integrations/garages-and-dealerships).
+</Tip>

@@ -6,6 +6,10 @@ icon: "server"
 
 Diese Seite listet die **server-seitigen** Events und Exports auf, die in Vehicles Keys verfügbar sind.
 
+<Info>
+  Jeder Export, der Schlüssel gibt, gibt einen **virtuellen** Schlüssel, nie ein Schlüssel-Item. Siehe [Schlüssel als Inventar-Items](/de/vehicles-keys/guides/keys-as-items).
+</Info>
+
 <CardGroup cols={2}>
   <Card title="Schlüssel an Identifier geben" icon="key" href="/de/vehicles-keys/server/give-keys-to-identifier">
     Gib einem Spieler Fahrzeugschlüssel anhand seines Identifiers.
@@ -53,6 +57,14 @@ Diese Seite listet die **server-seitigen** Events und Exports auf, die in Vehicl
 
   <Card title="Spieler hat Fahrzeug geknackt" icon="lock-open" href="/de/vehicles-keys/server/player-lockpicked-a-vehicle">
     Wird ausgelöst, wenn ein Fahrzeugschloss geknackt wird.
+  </Card>
+
+  <Card title="Schlüssel-Emulator benutzt" icon="walkie-talkie" href="/de/vehicles-keys/server/key-emulator-used">
+    Wird nach jedem Versuch mit dem Schlüssel-Emulator ausgelöst.
+  </Card>
+
+  <Card title="Schlüssel kopiert" icon="clone" href="/de/vehicles-keys/server/key-cloned">
+    Wird ausgelöst, wenn ein Dieb einen Schlüssel mit dem Schlüssel-Programmierer kopiert.
   </Card>
 
   <Card title="Polizei alarmiert" icon="siren-on" href="/de/vehicles-keys/server/police-alerted">

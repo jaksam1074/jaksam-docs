@@ -26,3 +26,11 @@ RegisterNetEvent("vehicle_shop:playerBoughtVehicle", function(playerId, plate)
     exports["vehicles_keys"]:refreshPlayerOwnedVehicles(playerId)
 end)
 ```
+
+## Clé virtuelle ou objet
+
+Les clés des voitures possédées sont toujours **virtuelles**, aussi avec [Les clés sont des objets d'inventaire](/fr/vehicles-keys/guides/keys-as-items) activé. Personne ne peut les voler.
+
+<Tip>
+  Avec `CONTINUOUSLY_REFRESH_PLAYERS_OWNED_VEHICLES = true` (par défaut, dans `integrations/sv_integrations.lua`), une voiture ajoutée à la table reçoit ses clés toute seule en 1 à 3 secondes. Cet export reste nécessaire quand une voiture change de propriétaire, parce que la ligne de la table est modifiée, pas ajoutée. Consulte [Garages et concessions](/fr/vehicles-keys/integrations/garages-and-dealerships).
+</Tip>

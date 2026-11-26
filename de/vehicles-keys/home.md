@@ -27,8 +27,12 @@ Dies ist die offizielle Dokumentation von **Vehicles Keys**.
     Vehicles Keys auf deinem Server installieren und zum Laufen bringen.
   </Card>
 
-  <Card title="Anleitungen" icon="book-open" href="/de/vehicles-keys/how-to-give-keys-with-car-command">
-    Schlüssel mit dem Car-Befehl geben, Kurzschließen beheben und weitere Anleitungen.
+  <Card title="Anleitungen" icon="book-open" href="/de/vehicles-keys/guides/remote-and-keys-list">
+    Die Fernbedienung, Schlüsselkopien, Kurzschließen, Alarmanlagen, Keyless-Autos und jedes Werkzeug für Diebe, für Admins und Spieler.
+  </Card>
+
+  <Card title="Garagen und Autohäuser" icon="warehouse" href="/de/vehicles-keys/integrations/garages-and-dealerships">
+    Sorg dafür, dass deine Garage und dein Autohaus die richtigen Schlüssel geben.
   </Card>
 
   <Card title="FAQ" icon="circle-question" href="/de/vehicles-keys/faq">

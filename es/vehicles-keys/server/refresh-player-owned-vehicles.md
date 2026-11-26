@@ -26,3 +26,11 @@ RegisterNetEvent("vehicle_shop:playerBoughtVehicle", function(playerId, plate)
     exports["vehicles_keys"]:refreshPlayerOwnedVehicles(playerId)
 end)
 ```
+
+## Llave virtual u objeto
+
+Las llaves de los coches propios siempre son **virtuales**, también con [Las llaves son objetos del inventario](/es/vehicles-keys/guides/keys-as-items) activado. Nadie las puede robar.
+
+<Tip>
+  Con `CONTINUOUSLY_REFRESH_PLAYERS_OWNED_VEHICLES = true` (por defecto, en `integrations/sv_integrations.lua`) un coche añadido a la tabla recibe sus llaves solo en 1 a 3 segundos. Este export sigue haciendo falta cuando un coche cambia de dueño, porque la fila de la tabla se cambia, no se añade. Consulta [Garajes y concesionarios](/es/vehicles-keys/integrations/garages-and-dealerships).
+</Tip>

@@ -27,8 +27,12 @@ Ceci est la documentation officielle de **Vehicles Keys**.
     Installe et fais fonctionner Vehicles Keys sur ton serveur.
   </Card>
 
-  <Card title="Guides" icon="book-open" href="/fr/vehicles-keys/how-to-give-keys-with-car-command">
-    Donner des clés avec la commande car, corriger le court-circuitage et d'autres tutoriels.
+  <Card title="Guides" icon="book-open" href="/fr/vehicles-keys/guides/remote-and-keys-list">
+    La télécommande, les copies de clés, le démarrage aux fils, les alarmes, les voitures keyless et tous les outils de vol, pour les admins et les joueurs.
+  </Card>
+
+  <Card title="Garages et concessions" icon="warehouse" href="/fr/vehicles-keys/integrations/garages-and-dealerships">
+    Fais en sorte que ton garage et ton magasin de véhicules donnent les bonnes clés.
   </Card>
 
   <Card title="FAQ" icon="circle-question" href="/fr/vehicles-keys/faq">

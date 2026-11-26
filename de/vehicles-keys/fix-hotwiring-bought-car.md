@@ -1,52 +1,42 @@
 ---
 title: "Kurzschließen bei gekauftem Fahrzeug beheben"
-description: "Die Fahrzeuge eines Spielers nach einem Kauf aktualisieren, damit er es nicht kurzschließen muss, für gängige Fahrzeug-Shop-Scripts."
+description: "Ein Spieler muss ein Auto kurzschließen, das er gerade gekauft hat: warum das passiert und die Zeile für das Autohaus"
 icon: "wrench"
 ---
 
+Ein Spieler kauft ein Auto und das Script verlangt, dass er es kurzschließt: Vehicles Keys weiß noch nicht, dass das Auto ihm gehört.
+
+## Prüf zuerst das hier
+
+<Steps>
+  <Step title="Ist die automatische Beobachtung an?">
+    In `vehicles_keys/integrations/sv_integrations.lua` muss `CONTINUOUSLY_REFRESH_PLAYERS_OWNED_VEHICLES` auf `true` stehen (der Standard). Dann bekommt jedes Auto, das ein Autohaus in `owned_vehicles` oder `player_vehicles` speichert, seine Schlüssel in 1 bis 3 Sekunden, ohne dass du eine Zeile hinzufügen musst.
+  </Step>
+  <Step title="Speichert das Autohaus das Auto in der Datenbank?">
+    Ein Auto, das nicht gespeichert wird (ein Mietwagen, eine Probefahrt), bekommt nie von selbst Schlüssel. Gib einen temporären Schlüssel, siehe [Garagen und Autohäuser](/de/vehicles-keys/integrations/garages-and-dealerships#die-zeilen).
+  </Step>
+  <Step title="Gibt das Autohaus die Schlüssel eines anderen Scripts?">
+    Zeilen mit `vehiclekeys`, `GiveKeys` oder `SetOwner` müssen ersetzt werden. Die fertigen Anleitungen für **esx_vehicleshop**, **qb-vehicleshop**, **qb-garages**, **qbx_vehicleshop** und **qbx_garages** stehen unter [Garagen und Autohäuser](/de/vehicles-keys/integrations/garages-and-dealerships).
+  </Step>
+</Steps>
+
 ## Generisches Script
 
-Musst du ein Fahrzeug direkt nach dem Kauf kurzschließen, füge [diese einfache Codezeile](/de/vehicles-keys/client/refresh-self-owned-vehicles) zu deinem Script hinzu, nachdem das Fahrzeug zur Tabelle `owned_vehicles` / `player_vehicles` (je nach Framework) hinzugefügt wurde.
-
-Eventuell willst du davor ein `Citizen.Wait(2000)` einfügen, falls das Fahrzeug zum Zeitpunkt des Event-Triggers noch nicht in der Tabelle war.
-
-## esx_vehicleshop
-
-### Erster Schritt
-
-Gehe zu `esx_vehicleshop/server/main.lua` und suche nach folgendem Code:
-
-<Frame>
-  ![esx_vehicleshop setVehicleOwnedPlayerId before](/images/esx_vehicleshop_setVehicleOwnedPlayerId_before.png)
-</Frame>
-
-Und füge diese Zeile hinzu:
+Musst du ein Fahrzeug direkt nach dem Kauf kurzschließen, füge [diese Zeile](/de/vehicles-keys/server/refresh-player-owned-vehicles) zu deinem Script hinzu, nachdem das Fahrzeug zur Tabelle `owned_vehicles` / `player_vehicles` (je nach Framework) hinzugefügt wurde:
 
 ```lua
 exports["vehicles_keys"]:refreshPlayerOwnedVehicles(playerId)
 ```
 
-<Frame>
-  ![esx_vehicleshop setVehicleOwnedPlayerId after](/images/esx_vehicleshop_setVehicleOwnedPlayerId_after.png)
-</Frame>
-
-### Zweiter Schritt
-
-Gehe zu `esx_vehicleshop/server/main.lua` (die gleiche Datei wie zuvor) und suche nach folgendem Code:
-
-<Frame>
-  ![esx_vehicleshop buyVehicle before](/images/esx_vehicleshop_buyVehicle_before.png)
-</Frame>
-
-Und füge diese Zeile hinzu:
+Client-seitig macht [dieses Event](/de/vehicles-keys/client/refresh-self-owned-vehicles) dasselbe:
 
 ```lua
-exports["vehicles_keys"]:refreshPlayerOwnedVehicles(source)
+TriggerServerEvent("vehicles_keys:refreshMineOwnedVehicles")
 ```
 
-<Frame>
-  ![esx_vehicleshop buyVehicle after](/images/esx_vehicleshop_buyVehicle_after.png)
-</Frame>
+## Andere Autohäuser
+
+Die Anleitungen unten wurden mit Screenshots dieser Autohäuser gemacht. Wenn deine Datei anders aussieht (eine neuere Version), folge der [generischen Anleitung](#generisches-script): die Zeile ist immer dieselbe, nur ihre Stelle ändert sich.
 
 ## esx_advancedvehicleshop
 
@@ -65,52 +55,6 @@ exports["vehicles_keys"]:refreshPlayerOwnedVehicles(source)
 <Frame>
   ![esx_advancedvehicleshop after](/images/esx_advancedvehicleshop_after.png)
 </Frame>
-
-## qb-vehicleshop
-
-### Erster Schritt
-
-Gehe zu `qb-vehicleshop/server.lua` und füge folgenden Code nach **allen** `exports.oxmysql:insert`-Aufrufen hinzu.
-
-<Note>
-  Im Beispiel wird es nur einmal gezeigt, du musst es aber mehrfach hinzufügen.
-</Note>
-
-<Frame>
-  ![qb-vehicleshop before](/images/qb-vehicleshop_before.png)
-</Frame>
-
-Füge folgenden Code hinzu:
-
-```lua
-SetTimeout(1000, function()
-    exports["vehicles_keys"]:refreshPlayerOwnedVehicles( pData.PlayerData.source )
-end)
-```
-
-An manchen Stellen musst du `pData` durch etwas anderes ersetzen. Hier siehst du, wo der Code hinkommt und wovon `pData` abhängt.
-
-<Frame>
-  ![qb-vehicleshop after](/images/qb-vehicleshop_after.png)
-</Frame>
-
-<Note>
-  Die grünen Kreise im Screenshot müssen übereinstimmen, ist der erste zum Beispiel `targetPlayer`, muss der zweite auch `targetPlayer` sein.
-</Note>
-
-### Zweiter Schritt
-
-Gehe zu `qb-vehicleshop/server.lua` (die gleiche Datei wie zuvor) und ersetze alle diese Events (sie stehen am Ende der Datei):
-
-```lua
-TriggerClientEvent('vehiclekeys:client:SetOwner', buyerId, plate)
-```
-
-durch folgenden Code:
-
-```lua
-exports["vehicles_keys"]:refreshPlayerOwnedVehicles(buyerId)
-```
 
 ## okokVehicleShop
 

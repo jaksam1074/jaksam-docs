@@ -26,3 +26,15 @@ RegisterNetEvent("vehicle_shop:playerBoughtVehicle", function(playerId, plate)
     exports["vehicles_keys"]:giveVehicleKeysToIdentifier(identifier, plate, "owned")
 end)
 ```
+
+### Schlüsseltypen
+
+| Typ | Was der Spieler bekommt |
+|---|---|
+| `"temporary"` | Einen Schlüssel, der in der Schlüsselliste als **Temporär** angezeigt wird. Nach einem Neustart ist er weg |
+| `"owned"` | Einen Schlüssel, der als **Eigenes** angezeigt wird: der Spieler kann Kopien geben und das Schloss wechseln. Er wird nicht gespeichert: nach einem Neustart kommt er nur zurück, wenn das Auto in `owned_vehicles` / `player_vehicles` steht |
+| `"other_player"` | Einen Schlüssel, der als **Kopie** angezeigt wird, wie eine Kopie vom Besitzer. Nach einem Neustart ist er weg |
+
+## Virtueller Schlüssel oder Item
+
+Das gibt einen **virtuellen** Schlüssel, nie ein Schlüssel-Item, auch mit [Schlüssel sind Inventargegenstände](/de/vehicles-keys/guides/keys-as-items).

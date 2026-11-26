@@ -6,6 +6,10 @@ icon: "server"
 
 Esta página lista los eventos y exports del **lado servidor** disponibles en Vehicles Keys.
 
+<Info>
+  Todos los exports que dan llaves dan una llave **virtual**, nunca un objeto llave. Consulta [Llaves como objetos del inventario](/es/vehicles-keys/guides/keys-as-items).
+</Info>
+
 <CardGroup cols={2}>
   <Card title="Give keys to identifier" icon="key" href="/es/vehicles-keys/server/give-keys-to-identifier">
     Da llaves de vehículo a un jugador por identifier.
@@ -53,6 +57,14 @@ Esta página lista los eventos y exports del **lado servidor** disponibles en Ve
 
   <Card title="Player lockpicked a vehicle" icon="lock-open" href="/es/vehicles-keys/server/player-lockpicked-a-vehicle">
     Se activa cuando se abre con ganzúa un vehículo.
+  </Card>
+
+  <Card title="Key emulator used" icon="walkie-talkie" href="/es/vehicles-keys/server/key-emulator-used">
+    Se activa después de cada intento del emulador de llave.
+  </Card>
+
+  <Card title="Key cloned" icon="clone" href="/es/vehicles-keys/server/key-cloned">
+    Se activa cuando un ladrón copia una llave con el programador de llaves.
   </Card>
 
   <Card title="Police alert" icon="siren-on" href="/es/vehicles-keys/server/police-alerted">

@@ -4,7 +4,7 @@ description: "Donne-toi les clés du véhicule que tu conduis actuellement, sans
 icon: "car-side"
 ---
 
-Cet event fait la même chose que [Self give vehicle plate](/fr/vehicles-keys/client/self-give-vehicle-plate), mais c'est encore plus simple puisqu'il ne nécessite aucun paramètre — c'est juste une ligne à copier-coller.
+Cet event fait la même chose que [Self give vehicle plate](/fr/vehicles-keys/client/self-give-vehicle-plate), mais c'est encore plus simple puisqu'il ne nécessite aucun paramètre : c'est juste une ligne à copier-coller.
 
 Déclencher cet event trouvera automatiquement le véhicule que conduit le joueur local et lui donnera ses clés.
 
@@ -28,3 +28,7 @@ RegisterNetEvent("driving_school:test_started", function()
     TriggerServerEvent("vehicles_keys:selfGiveCurrentVehicleKeys")
 end)
 ```
+
+## Clé virtuelle ou objet
+
+Il donne une clé **temporaire**. Cet event est aussi celui que le script utilise pour les clés trouvées en fouillant une voiture : avec **Les clés trouvées en fouillant une voiture sont des objets** activé (consulte [Clés en objets d'inventaire](/fr/vehicles-keys/guides/keys-as-items)), le joueur reçoit une **clé en objet** qui ne marche plus au prochain redémarrage, et rien s'il a déjà une clé de cette voiture. Sinon, c'est une clé virtuelle.
