@@ -11,3 +11,7 @@ This is useful to update the list of owned vehicles when a player buys a new veh
 ```lua Event
 TriggerServerEvent("vehicles_keys:refreshMineOwnedVehicles")
 ```
+
+## Virtual key or item
+
+The keys of owned cars are always **virtual**, also with [Keys are inventory items](/vehicles-keys/guides/keys-as-items) on.

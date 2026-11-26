@@ -1,52 +1,42 @@
 ---
 title: "Fix hotwiring bought car"
-description: "Refresh a player's owned vehicles after a purchase so they don't have to hotwire it, for common vehicle shop scripts."
+description: "A player has to hotwire a car they just bought: why it happens and the line to add to the vehicle shop"
 icon: "wrench"
 ---
 
+A player buys a car and the script asks them to hotwire it: Vehicles Keys does not know yet that the car is theirs.
+
+## Check these first
+
+<Steps>
+  <Step title="Is the automatic watch on?">
+    In `vehicles_keys/integrations/sv_integrations.lua`, `CONTINUOUSLY_REFRESH_PLAYERS_OWNED_VEHICLES` must be `true` (the default). Then every car a shop saves in `owned_vehicles` or `player_vehicles` gets its keys in 1 to 3 seconds, with no line to add.
+  </Step>
+  <Step title="Does the shop save the car in the database?">
+    A car that is not saved (a rental, a test drive) never gets keys by itself. Give a temporary key, see [Garages and dealerships](/vehicles-keys/integrations/garages-and-dealerships#the-lines).
+  </Step>
+  <Step title="Does the shop give the keys of another script?">
+    Lines with `vehiclekeys`, `GiveKeys` or `SetOwner` must be replaced. The ready recipes for **esx_vehicleshop**, **qb-vehicleshop**, **qb-garages**, **qbx_vehicleshop** and **qbx_garages** are in [Garages and dealerships](/vehicles-keys/integrations/garages-and-dealerships).
+  </Step>
+</Steps>
+
 ## Generic script
 
-If you have to hotwire a vehicle right after purchasing it, add [this simple line of code](/vehicles-keys/client/refresh-self-owned-vehicles) to your script, after the vehicle has been added to the `owned_vehicles` / `player_vehicles` table (depending on the framework).
-
-You may want to add a `Citizen.Wait(2000)` before that line, in case the vehicle wasn't yet in the table at the moment you triggered the event.
-
-## esx_vehicleshop
-
-### First step
-
-Go to `esx_vehicleshop/server/main.lua` and search for the following code:
-
-<Frame>
-  ![esx_vehicleshop setVehicleOwnedPlayerId before](/images/esx_vehicleshop_setVehicleOwnedPlayerId_before.png)
-</Frame>
-
-And add this line:
+If you have to hotwire a vehicle right after purchasing it, add [this line](/vehicles-keys/server/refresh-player-owned-vehicles) to your script, after the vehicle has been added to the `owned_vehicles` / `player_vehicles` table (depending on the framework):
 
 ```lua
 exports["vehicles_keys"]:refreshPlayerOwnedVehicles(playerId)
 ```
 
-<Frame>
-  ![esx_vehicleshop setVehicleOwnedPlayerId after](/images/esx_vehicleshop_setVehicleOwnedPlayerId_after.png)
-</Frame>
-
-### Second step
-
-Go to `esx_vehicleshop/server/main.lua` (the same file as before) and search for the following code:
-
-<Frame>
-  ![esx_vehicleshop buyVehicle before](/images/esx_vehicleshop_buyVehicle_before.png)
-</Frame>
-
-And add this line:
+From the client side, the same is [this event](/vehicles-keys/client/refresh-self-owned-vehicles):
 
 ```lua
-exports["vehicles_keys"]:refreshPlayerOwnedVehicles(source)
+TriggerServerEvent("vehicles_keys:refreshMineOwnedVehicles")
 ```
 
-<Frame>
-  ![esx_vehicleshop buyVehicle after](/images/esx_vehicleshop_buyVehicle_after.png)
-</Frame>
+## Other shops
+
+The recipes below were made with screenshots of these shops. If your file looks different (a newer version), follow the [generic recipe](#generic-script): the line is always the same, only its place changes.
 
 ## esx_advancedvehicleshop
 
@@ -65,52 +55,6 @@ exports["vehicles_keys"]:refreshPlayerOwnedVehicles(source)
 <Frame>
   ![esx_advancedvehicleshop after](/images/esx_advancedvehicleshop_after.png)
 </Frame>
-
-## qb-vehicleshop
-
-### First step
-
-Go to `qb-vehicleshop/server.lua` and add the following code after **all** `exports.oxmysql:insert` calls.
-
-<Note>
-  In the example it's shown only once, but you have to add it multiple times.
-</Note>
-
-<Frame>
-  ![qb-vehicleshop before](/images/qb-vehicleshop_before.png)
-</Frame>
-
-Add the following code:
-
-```lua
-SetTimeout(1000, function()
-    exports["vehicles_keys"]:refreshPlayerOwnedVehicles( pData.PlayerData.source )
-end)
-```
-
-In certain parts, you'll have to replace `pData` with something else. Here it shows where to add the code and what `pData` depends on.
-
-<Frame>
-  ![qb-vehicleshop after](/images/qb-vehicleshop_after.png)
-</Frame>
-
-<Note>
-  The green circles shown in the screenshot must match — so if the first one is, for example, `targetPlayer`, the second one must be `targetPlayer` as well.
-</Note>
-
-### Second step
-
-Go to `qb-vehicleshop/server.lua` (the same file as before) and replace all these events (they're at the bottom of the file):
-
-```lua
-TriggerClientEvent('vehiclekeys:client:SetOwner', buyerId, plate)
-```
-
-with the following code:
-
-```lua
-exports["vehicles_keys"]:refreshPlayerOwnedVehicles(buyerId)
-```
 
 ## okokVehicleShop
 

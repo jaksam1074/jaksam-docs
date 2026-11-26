@@ -305,9 +305,27 @@
                     "group": "Guides",
                     "icon": "key",
                     "pages": [
+                      "vehicles-keys/guides/remote-and-keys-list",
+                      "vehicles-keys/guides/keys-as-items",
+                      "vehicles-keys/guides/hotwire-and-search",
+                      "vehicles-keys/guides/break-in",
+                      "vehicles-keys/guides/alarms",
+                      "vehicles-keys/guides/keyless-and-relay",
+                      "vehicles-keys/guides/key-emulator",
+                      "vehicles-keys/guides/key-cloning",
+                      "vehicles-keys/guides/theft-presets",
+                      "vehicles-keys/guides/sell-a-car",
+                      "vehicles-keys/guides/job-vehicles",
                       "vehicles-keys/how-to-give-keys-with-car-command",
-                      "vehicles-keys/fix-hotwiring-bought-car",
                       "vehicles-keys/lock-unlock-vehicle"
+                    ]
+                  },
+                  {
+                    "group": "Integrations",
+                    "icon": "plug",
+                    "pages": [
+                      "vehicles-keys/integrations/garages-and-dealerships",
+                      "vehicles-keys/fix-hotwiring-bought-car"
                     ]
                   }
                 ]
@@ -1154,6 +1172,8 @@
                       "vehicles-keys/server/vehicle-locked-unlocked",
                       "vehicles-keys/server/player-hotwired-a-vehicle",
                       "vehicles-keys/server/player-lockpicked-a-vehicle",
+                      "vehicles-keys/server/key-emulator-used",
+                      "vehicles-keys/server/key-cloned",
                       "vehicles-keys/server/give-keys-to-identifier",
                       "vehicles-keys/server/remove-keys-from-identifier",
                       "vehicles-keys/server/give-keys-to-player-id",
@@ -1607,9 +1627,27 @@
                     "group": "Anleitungen",
                     "icon": "key",
                     "pages": [
+                      "de/vehicles-keys/guides/remote-and-keys-list",
+                      "de/vehicles-keys/guides/keys-as-items",
+                      "de/vehicles-keys/guides/hotwire-and-search",
+                      "de/vehicles-keys/guides/break-in",
+                      "de/vehicles-keys/guides/alarms",
+                      "de/vehicles-keys/guides/keyless-and-relay",
+                      "de/vehicles-keys/guides/key-emulator",
+                      "de/vehicles-keys/guides/key-cloning",
+                      "de/vehicles-keys/guides/theft-presets",
+                      "de/vehicles-keys/guides/sell-a-car",
+                      "de/vehicles-keys/guides/job-vehicles",
                       "de/vehicles-keys/how-to-give-keys-with-car-command",
-                      "de/vehicles-keys/fix-hotwiring-bought-car",
                       "de/vehicles-keys/lock-unlock-vehicle"
+                    ]
+                  },
+                  {
+                    "group": "Integrationen",
+                    "icon": "plug",
+                    "pages": [
+                      "de/vehicles-keys/integrations/garages-and-dealerships",
+                      "de/vehicles-keys/fix-hotwiring-bought-car"
                     ]
                   }
                 ]
@@ -2457,6 +2495,8 @@
                       "de/vehicles-keys/server/vehicle-locked-unlocked",
                       "de/vehicles-keys/server/player-hotwired-a-vehicle",
                       "de/vehicles-keys/server/player-lockpicked-a-vehicle",
+                      "de/vehicles-keys/server/key-emulator-used",
+                      "de/vehicles-keys/server/key-cloned",
                       "de/vehicles-keys/server/give-keys-to-identifier",
                       "de/vehicles-keys/server/remove-keys-from-identifier",
                       "de/vehicles-keys/server/give-keys-to-player-id",
@@ -2909,9 +2949,27 @@
                     "group": "Guías",
                     "icon": "key",
                     "pages": [
+                      "es/vehicles-keys/guides/remote-and-keys-list",
+                      "es/vehicles-keys/guides/keys-as-items",
+                      "es/vehicles-keys/guides/hotwire-and-search",
+                      "es/vehicles-keys/guides/break-in",
+                      "es/vehicles-keys/guides/alarms",
+                      "es/vehicles-keys/guides/keyless-and-relay",
+                      "es/vehicles-keys/guides/key-emulator",
+                      "es/vehicles-keys/guides/key-cloning",
+                      "es/vehicles-keys/guides/theft-presets",
+                      "es/vehicles-keys/guides/sell-a-car",
+                      "es/vehicles-keys/guides/job-vehicles",
                       "es/vehicles-keys/how-to-give-keys-with-car-command",
-                      "es/vehicles-keys/fix-hotwiring-bought-car",
                       "es/vehicles-keys/lock-unlock-vehicle"
+                    ]
+                  },
+                  {
+                    "group": "Integraciones",
+                    "icon": "plug",
+                    "pages": [
+                      "es/vehicles-keys/integrations/garages-and-dealerships",
+                      "es/vehicles-keys/fix-hotwiring-bought-car"
                     ]
                   }
                 ]
@@ -3759,6 +3817,8 @@
                       "es/vehicles-keys/server/vehicle-locked-unlocked",
                       "es/vehicles-keys/server/player-hotwired-a-vehicle",
                       "es/vehicles-keys/server/player-lockpicked-a-vehicle",
+                      "es/vehicles-keys/server/key-emulator-used",
+                      "es/vehicles-keys/server/key-cloned",
                       "es/vehicles-keys/server/give-keys-to-identifier",
                       "es/vehicles-keys/server/remove-keys-from-identifier",
                       "es/vehicles-keys/server/give-keys-to-player-id",
@@ -4211,9 +4271,27 @@
                     "group": "Guides",
                     "icon": "key",
                     "pages": [
+                      "fr/vehicles-keys/guides/remote-and-keys-list",
+                      "fr/vehicles-keys/guides/keys-as-items",
+                      "fr/vehicles-keys/guides/hotwire-and-search",
+                      "fr/vehicles-keys/guides/break-in",
+                      "fr/vehicles-keys/guides/alarms",
+                      "fr/vehicles-keys/guides/keyless-and-relay",
+                      "fr/vehicles-keys/guides/key-emulator",
+                      "fr/vehicles-keys/guides/key-cloning",
+                      "fr/vehicles-keys/guides/theft-presets",
+                      "fr/vehicles-keys/guides/sell-a-car",
+                      "fr/vehicles-keys/guides/job-vehicles",
                       "fr/vehicles-keys/how-to-give-keys-with-car-command",
-                      "fr/vehicles-keys/fix-hotwiring-bought-car",
                       "fr/vehicles-keys/lock-unlock-vehicle"
+                    ]
+                  },
+                  {
+                    "group": "Intégrations",
+                    "icon": "plug",
+                    "pages": [
+                      "fr/vehicles-keys/integrations/garages-and-dealerships",
+                      "fr/vehicles-keys/fix-hotwiring-bought-car"
                     ]
                   }
                 ]
@@ -5061,6 +5139,8 @@
                       "fr/vehicles-keys/server/vehicle-locked-unlocked",
                       "fr/vehicles-keys/server/player-hotwired-a-vehicle",
                       "fr/vehicles-keys/server/player-lockpicked-a-vehicle",
+                      "fr/vehicles-keys/server/key-emulator-used",
+                      "fr/vehicles-keys/server/key-cloned",
                       "fr/vehicles-keys/server/give-keys-to-identifier",
                       "fr/vehicles-keys/server/remove-keys-from-identifier",
                       "fr/vehicles-keys/server/give-keys-to-player-id",

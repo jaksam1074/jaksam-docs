@@ -27,8 +27,12 @@ This is the official **Vehicles Keys** documentation.
     Get Vehicles Keys installed and running on your server.
   </Card>
 
-  <Card title="Guides" icon="book-open" href="/vehicles-keys/how-to-give-keys-with-car-command">
-    Giving keys with the car command, fixing hotwiring, and other how-tos.
+  <Card title="Guides" icon="book-open" href="/vehicles-keys/guides/remote-and-keys-list">
+    The remote, key copies, hotwiring, alarms, keyless cars and every theft tool, for admins and players.
+  </Card>
+
+  <Card title="Garages and dealerships" icon="warehouse" href="/vehicles-keys/integrations/garages-and-dealerships">
+    Make your garage and vehicle shop give the right keys.
   </Card>
 
   <Card title="FAQ" icon="circle-question" href="/vehicles-keys/faq">

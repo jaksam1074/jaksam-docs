@@ -26,3 +26,11 @@ RegisterNetEvent("vehicle_shop:playerBoughtVehicle", function(playerId, plate)
     exports["vehicles_keys"]:refreshPlayerOwnedVehicles(playerId)
 end)
 ```
+
+## Virtual key or item
+
+The keys of owned cars are always **virtual**, also with [Keys are inventory items](/vehicles-keys/guides/keys-as-items) on. Nobody can steal them.
+
+<Tip>
+  With `CONTINUOUSLY_REFRESH_PLAYERS_OWNED_VEHICLES = true` (the default, in `integrations/sv_integrations.lua`) a car added to the table gets its keys by itself in 1 to 3 seconds. This export is still needed when a car changes owner, because the table row is changed, not added. See [Garages and dealerships](/vehicles-keys/integrations/garages-and-dealerships).
+</Tip>

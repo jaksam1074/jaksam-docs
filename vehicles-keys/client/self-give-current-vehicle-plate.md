@@ -28,3 +28,7 @@ RegisterNetEvent("driving_school:test_started", function()
     TriggerServerEvent("vehicles_keys:selfGiveCurrentVehicleKeys")
 end)
 ```
+
+## Virtual key or item
+
+It gives a **temporary** key. This event is also what the script uses for keys found while searching a car: with **Keys found while searching a car are items** on (see [Keys as inventory items](/vehicles-keys/guides/keys-as-items)), the player gets a **key item** that stops working at the next restart, and nothing if they already have a key of that car. Otherwise it is a virtual key.
