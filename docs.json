@@ -101,11 +101,22 @@
                       "jaksam-inventory/guides/customize-theme",
                       "jaksam-inventory/guides/admin-inventory",
                       "jaksam-inventory/guides/metadata",
+                      "jaksam-inventory/guides/multi-cell-items",
                       "jaksam-inventory/guides/context-actions",
                       "jaksam-inventory/guides/action-buttons",
                       "jaksam-inventory/guides/weapon-attachments",
                       "jaksam-inventory/guides/block-police-weapon-rob",
-                      "jaksam-inventory/guides/crafting"
+                      "jaksam-inventory/guides/crafting",
+                      "jaksam-inventory/guides/clothing-as-items",
+                      "jaksam-inventory/guides/crafting-benches",
+                      "jaksam-inventory/guides/inventory-tools",
+                      "jaksam-inventory/guides/quick-edit-items",
+                      "jaksam-inventory/guides/weapons-on-body",
+                      "jaksam-inventory/guides/items-on-the-ground",
+                      "jaksam-inventory/guides/carry-items",
+                      "jaksam-inventory/guides/hotbar-as-belt",
+                      "jaksam-inventory/guides/quick-use-wheel",
+                      "jaksam-inventory/guides/vehicle-class-sizes"
                     ]
                   }
                 ]
@@ -1423,11 +1434,22 @@
                       "de/jaksam-inventory/guides/customize-theme",
                       "de/jaksam-inventory/guides/admin-inventory",
                       "de/jaksam-inventory/guides/metadata",
+                      "de/jaksam-inventory/guides/multi-cell-items",
                       "de/jaksam-inventory/guides/context-actions",
                       "de/jaksam-inventory/guides/action-buttons",
                       "de/jaksam-inventory/guides/weapon-attachments",
                       "de/jaksam-inventory/guides/block-police-weapon-rob",
-                      "de/jaksam-inventory/guides/crafting"
+                      "de/jaksam-inventory/guides/crafting",
+                      "de/jaksam-inventory/guides/clothing-as-items",
+                      "de/jaksam-inventory/guides/crafting-benches",
+                      "de/jaksam-inventory/guides/inventory-tools",
+                      "de/jaksam-inventory/guides/quick-edit-items",
+                      "de/jaksam-inventory/guides/weapons-on-body",
+                      "de/jaksam-inventory/guides/items-on-the-ground",
+                      "de/jaksam-inventory/guides/carry-items",
+                      "de/jaksam-inventory/guides/hotbar-as-belt",
+                      "de/jaksam-inventory/guides/quick-use-wheel",
+                      "de/jaksam-inventory/guides/vehicle-class-sizes"
                     ]
                   }
                 ]
@@ -2745,11 +2767,22 @@
                       "es/jaksam-inventory/guides/customize-theme",
                       "es/jaksam-inventory/guides/admin-inventory",
                       "es/jaksam-inventory/guides/metadata",
+                      "es/jaksam-inventory/guides/multi-cell-items",
                       "es/jaksam-inventory/guides/context-actions",
                       "es/jaksam-inventory/guides/action-buttons",
                       "es/jaksam-inventory/guides/weapon-attachments",
                       "es/jaksam-inventory/guides/block-police-weapon-rob",
-                      "es/jaksam-inventory/guides/crafting"
+                      "es/jaksam-inventory/guides/crafting",
+                      "es/jaksam-inventory/guides/clothing-as-items",
+                      "es/jaksam-inventory/guides/crafting-benches",
+                      "es/jaksam-inventory/guides/inventory-tools",
+                      "es/jaksam-inventory/guides/quick-edit-items",
+                      "es/jaksam-inventory/guides/weapons-on-body",
+                      "es/jaksam-inventory/guides/items-on-the-ground",
+                      "es/jaksam-inventory/guides/carry-items",
+                      "es/jaksam-inventory/guides/hotbar-as-belt",
+                      "es/jaksam-inventory/guides/quick-use-wheel",
+                      "es/jaksam-inventory/guides/vehicle-class-sizes"
                     ]
                   }
                 ]
@@ -4067,11 +4100,22 @@
                       "fr/jaksam-inventory/guides/customize-theme",
                       "fr/jaksam-inventory/guides/admin-inventory",
                       "fr/jaksam-inventory/guides/metadata",
+                      "fr/jaksam-inventory/guides/multi-cell-items",
                       "fr/jaksam-inventory/guides/context-actions",
                       "fr/jaksam-inventory/guides/action-buttons",
                       "fr/jaksam-inventory/guides/weapon-attachments",
                       "fr/jaksam-inventory/guides/block-police-weapon-rob",
-                      "fr/jaksam-inventory/guides/crafting"
+                      "fr/jaksam-inventory/guides/crafting",
+                      "fr/jaksam-inventory/guides/clothing-as-items",
+                      "fr/jaksam-inventory/guides/crafting-benches",
+                      "fr/jaksam-inventory/guides/inventory-tools",
+                      "fr/jaksam-inventory/guides/quick-edit-items",
+                      "fr/jaksam-inventory/guides/weapons-on-body",
+                      "fr/jaksam-inventory/guides/items-on-the-ground",
+                      "fr/jaksam-inventory/guides/carry-items",
+                      "fr/jaksam-inventory/guides/hotbar-as-belt",
+                      "fr/jaksam-inventory/guides/quick-use-wheel",
+                      "fr/jaksam-inventory/guides/vehicle-class-sizes"
                     ]
                   }
                 ]

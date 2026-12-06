@@ -35,3 +35,35 @@ Mit dieser Berechtigung kann der Spieler:
     Admin-Befehle nutzen (`/giveitem`, `/removeitem`, usw.)
   </Card>
 </CardGroup>
+
+## Zugriff des Teams auf Spielerinventare
+
+Moderatoren können die Inventare anderer Spieler öffnen, ohne das Admin-Menü zu bekommen. Gib ihnen die eigene Berechtigung:
+
+```bash
+add_ace group.moderator jaksam_inventory.openinventory allow # Nur /openinventory auf Spielerinventare
+```
+
+Mit dieser Berechtigung öffnet der Spieler mit `/openinventory <Server-ID oder Charakter-Identifier>` das Inventar eines Spielers, online oder offline, und kann dessen Gegenstände verschieben. Admin-Menü, Omnipack, Lager, Kofferräume und alle anderen Inventartypen bleiben weiterhin gesperrt. Volle Admins (`jaksam_inventory` oder `jaksam`) haben sie bereits, für sie musst du nichts ändern.
+
+## Zugriff des Teams auf einzelne Befehle
+
+Diese Befehle haben ihre eigene Berechtigung, so kannst du einem Moderator einen einzelnen Befehl ohne das Admin-Menü geben (`/inventory`, also das Admin-Menü selbst, braucht weiterhin die volle Berechtigung):
+
+| Berechtigung | Befehl |
+|---|---|
+| `jaksam_inventory.openinventory` | `/openinventory` (nur Spielerinventare) |
+| `jaksam_inventory.giveitem` | `/giveitem` |
+| `jaksam_inventory.removeitem` | `/removeitem` |
+| `jaksam_inventory.clearinventory` | `/clearinventory` |
+| `jaksam_inventory.omnipack` | das Omnipack (F1 im Inventar) |
+
+```bash
+add_ace group.moderator jaksam_inventory.giveitem allow # Nur /giveitem
+```
+
+Mehr braucht es nicht: keine `command.giveitem`-Berechtigung. Ein Spieler ohne Berechtigung bekommt im Spiel eine Meldung. Volle Admins (`jaksam_inventory` oder `jaksam`) haben bereits alle.
+
+<Note>
+  Die Namen beginnen mit der **ACE-Berechtigung**, die unter **Einstellungen** → **Allgemein** eingestellt ist (`jaksam_inventory`, außer du hast sie geändert). Hast du sie auf `myinv` geändert, heißen die Berechtigungen `myinv.giveitem`, `myinv.openinventory` und so weiter.
+</Note>

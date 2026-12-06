@@ -29,7 +29,7 @@ Dieses Script funktioniert mit anderen beliebten Inventarsystemen wie es_extende
 | [Are hotkeys enabled](/de/jaksam-inventory/functions/client/are-hotkeys-enabled) | Gibt zurück, ob Hotkeys aktuell aktiviert sind |
 | [Dequip weapon](/de/jaksam-inventory/functions/client/dequip-weapon) | Legt die aktuell ausgerüstete Waffe ab |
 | [Set weapon wheel](/de/jaksam-inventory/functions/client/set-weapon-wheel) | Aktiviert oder deaktiviert das Standard-GTA5-Waffenrad |
-| [Set jaksam weapon wheel](/de/jaksam-inventory/functions/client/set-jaksam-weapon-wheel) | Aktiviert oder deaktiviert das radiale jaksam-Waffenrad |
+| [Set jaksam weapon wheel](/de/jaksam-inventory/functions/client/set-jaksam-weapon-wheel) | Aktiviert oder deaktiviert das jaksam-Waffenrad (ein Sektor pro Waffenklasse) |
 | [Register action button](/de/jaksam-inventory/functions/client/register-action-button) | Registriert einen eigenen Action Button in der Inventar-Toolbar |
 | [Unregister action button](/de/jaksam-inventory/functions/client/unregister-action-button) | Entfernt einen zuvor registrierten Action Button |
 | [Show action button](/de/jaksam-inventory/functions/client/show-action-button) | Macht einen versteckten Action Button sichtbar |

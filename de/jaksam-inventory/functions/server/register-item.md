@@ -85,7 +85,7 @@ local success, err = exports['jaksam_inventory']:registerItem('custom_bag', {
 
 **Optionale Felder:** `description`, `image`, `close`, `maxStack`, `rarity`, `type`, `customSymbol`, `ammo`, `durability`, `degrade`, `decay`, `consume`, `isGrenadeType`, `separateWeight`, `universal`, `oxClientEvent`, `oxClientExport`, `oxServerExport`
 
-**Optionale Table-Felder** (rekursiv validiert, keine Funktionen darin erlaubt): `metadata`, `status`, `useOptions`, `inventoryOptions`, `throwableOptions`, `dynamicMetadata`
+**Optionale Table-Felder** (rekursiv validiert, keine Funktionen darin erlaubt): `metadata`, `status`, `useOptions`, `inventoryOptions`, `throwableOptions`, `dynamicMetadata`, `size` ({ w, h }, siehe [Mehrfeldrige Gegenstände](/de/jaksam-inventory/guides/multi-cell-items))
 
 Außerdem:
 

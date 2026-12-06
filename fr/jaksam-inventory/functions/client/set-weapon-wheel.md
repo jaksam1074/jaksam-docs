@@ -6,6 +6,8 @@ icon: "circle-dot"
 
 Active ou désactive la roue d'armes et les paramètres d'armes associés. Utile pour les minijeux où tu veux la roue d'armes de GTA 5.
 
+C'est la roue d'armes de **GTA 5**, qui retire les armes de l'inventaire. La roue des armes jaksam, avec un secteur par classe d'armes et les armes de l'inventaire, s'active dans **Paramètres** → **Armes** → **Activer la roue des armes** et se contrôle avec [Set jaksam weapon wheel](/fr/jaksam-inventory/functions/client/set-jaksam-weapon-wheel).
+
 <Warning>
   Cette fonction empêche l'utilisation des armes depuis l'inventaire, elle est principalement destinée aux minijeux FFA.
 </Warning>

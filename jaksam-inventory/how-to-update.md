@@ -87,6 +87,19 @@ Everything you change (settings, items, images, hooks, modules, translations, in
   </Accordion>
 </AccordionGroup>
 
+## What changes for players with 2.0
+
+Updating to 2.0 is the same folder swap. Most new features stay off until you turn them on, but a few change what players see from the first start:
+
+| Change | What to do if you don't want it |
+| --- | --- |
+| [Weapons are seen on the body](/jaksam-inventory/guides/weapons-on-body): long guns on the back, a pistol on the thigh | Untick **Settings** → **Seen on the character** → **Show weapons and gear on the body** |
+| **Give** hands the item straight to the only player in reach, without the player list. With two or more players close, the list opens as before | Tick **Settings** → **Give item manually** → **Always ask who to give to** |
+| The weapon wheel key binding has a new name, **Weapon wheel (hold)**: players who had changed the old "Open Weapon Wheel (Test)" bind it once again | Nothing to do, see [Set jaksam weapon wheel](/jaksam-inventory/functions/client/set-jaksam-weapon-wheel) |
+| The [quick use wheel](/jaksam-inventory/guides/quick-use-wheel) is on, but nobody sees it until they bind a key or use the jaksam weapon wheel | Untick **Settings** → **Quick use wheel** → **Enable the quick use wheel** |
+
+[Real items on the ground](/jaksam-inventory/guides/items-on-the-ground) stay off on servers that update, and are on for new installs.
+
 ## Moving from 1.27 or older to 1.28
 
 You only do this once. After it, every update is the simple one above.
