@@ -6,6 +6,8 @@ icon: "circle-dot"
 
 Enables or disables the weapon wheel and related weapon settings. Useful for minigames where you want the GTA 5 weapon wheel.
 
+This is the **GTA 5** weapon wheel, which takes weapons away from the inventory. The jaksam weapon wheel, with one sector per weapon class and the weapons of the inventory, is turned on in **Settings** → **Weapons** → **Enable weapon wheel** and controlled with [Set jaksam weapon wheel](/jaksam-inventory/functions/client/set-jaksam-weapon-wheel).
+
 <Warning>
   This function will prevent using weapons from the inventory, it's mainly for FFA minigames.
 </Warning>

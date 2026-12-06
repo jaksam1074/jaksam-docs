@@ -4,7 +4,7 @@ description: "Renvoie les limites du coffre ou de la boîte à gants pour un vé
 icon: "car"
 ---
 
-Renvoie les limites du coffre ou de la boîte à gants pour un véhicule en fonction du modèle. Utilise la configuration de `_data/vehicles.lua` avec la priorité : `trunkByModel`/`gloveboxByModel` > `trunkByClass`/`gloveboxByClass`. Renvoie `0, 0` si le véhicule/la classe est configuré pour ne pas avoir de coffre/boîte à gants (`noTrunkVehicles`, `noTrunkClasses`, etc.)
+Renvoie les limites du coffre ou de la boîte à gants pour un véhicule en fonction du modèle. La première taille trouvée l'emporte : le modèle dans `_data/vehicles.lua` (`trunkByModel`/`gloveboxByModel`), puis la classe dans **Paramètres** → **Coffre et boîte à gants par classe de véhicule**, puis la classe dans `_data/vehicles.lua` (`trunkByClass`/`gloveboxByClass`). Renvoie `0, 0` si le véhicule ou sa classe n'a pas de coffre ou de boîte à gants (`noTrunkVehicles`, `noTrunkClasses`, etc.) ou quand aucune taille n'est définie pour lui. Vois [Taille du coffre et de la boîte à gants par classe de véhicule](/fr/jaksam-inventory/guides/vehicle-class-sizes).
 
 <CodeGroup>
 
@@ -16,7 +16,7 @@ exports['jaksam_inventory']:getVehicleInventoryLimits(vehicleModel, inventoryTyp
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 local maxSlots, maxWeight = exports['jaksam_inventory']:getVehicleInventoryLimits(GetEntityModel(vehicle), "trunk")
 
-if maxWeight then
+if maxWeight and maxWeight > 0 then
     print("Trunk max weight: " .. maxWeight)
 else
     print("No specific config for this vehicle model/class")
@@ -39,9 +39,5 @@ local gloveboxSlots, gloveboxWeight = exports['jaksam_inventory']:getVehicleInve
 
 | Nom | Type de donnée | Description |
 | --- | --- | --- |
-| `maxSlots` | number \| nil | Le nombre maximum de slots pour l'inventaire du véhicule, ou nil si aucune configuration n'est trouvée |
-| `maxWeight` | number \| nil | Le poids maximum pour l'inventaire du véhicule, ou nil si aucune configuration n'est trouvée |
-
-### Notes
-
-La documentation source signalait une virgule manquante entre `'adder'` et `"glovebox"` dans l'exemple d'origine, corrigée ici. À vérifier si ce bug était également présent dans le script sous-jacent lui-même.
+| `maxSlots` | number | Le nombre maximum de slots pour l'inventaire du véhicule, 0 si aucun n'est défini |
+| `maxWeight` | number | Le poids maximum pour l'inventaire du véhicule, 0 si aucun n'est défini |

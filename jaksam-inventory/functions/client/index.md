@@ -30,7 +30,7 @@ This script works with other popular inventory systems, like es_extended, qb-inv
 | [Are hotkeys enabled](/jaksam-inventory/functions/client/are-hotkeys-enabled) | Returns whether hotkeys are currently enabled |
 | [Dequip weapon](/jaksam-inventory/functions/client/dequip-weapon) | Dequips the currently equipped weapon |
 | [Set weapon wheel](/jaksam-inventory/functions/client/set-weapon-wheel) | Enables or disables the default GTA5 weapon wheel |
-| [Set jaksam weapon wheel](/jaksam-inventory/functions/client/set-jaksam-weapon-wheel) | Enables or disables the jaksam radial weapon wheel |
+| [Set jaksam weapon wheel](/jaksam-inventory/functions/client/set-jaksam-weapon-wheel) | Enables or disables the jaksam weapon wheel (one sector per weapon class) |
 | [Register action button](/jaksam-inventory/functions/client/register-action-button) | Registers a custom action button in the inventory toolbar |
 | [Unregister action button](/jaksam-inventory/functions/client/unregister-action-button) | Removes a previously registered action button |
 | [Show action button](/jaksam-inventory/functions/client/show-action-button) | Makes a hidden action button visible |

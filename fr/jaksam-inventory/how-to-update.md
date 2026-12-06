@@ -87,6 +87,19 @@ Tout ce que tu modifies (paramètres, items, images, hooks, modules, traductions
   </Accordion>
 </AccordionGroup>
 
+## Ce qui change pour les joueurs avec la 2.0
+
+Passer à la 2.0 se fait avec le même remplacement de dossier. La plupart des nouvelles fonctions restent désactivées tant que tu ne les actives pas, mais quelques-unes changent ce que voient les joueurs dès le premier démarrage :
+
+| Changement | Que faire si tu n'en veux pas |
+| --- | --- |
+| [Les armes sont visibles sur le corps](/fr/jaksam-inventory/guides/weapons-on-body) : armes longues dans le dos, un pistolet sur la cuisse | Décoche **Paramètres** → **Visible sur le personnage** → **Montrer armes et équipement sur le corps** |
+| **Donner** remet l'objet directement au seul joueur à portée, sans la liste des joueurs. Avec deux joueurs proches ou plus, la liste s'ouvre comme avant | Coche **Paramètres** → **Donner un objet manuellement** → **Toujours demander à qui donner** |
+| Le raccourci de la roue des armes a un nouveau nom, **Roue des armes (maintenir)** : les joueurs qui avaient changé l'ancien « Open Weapon Wheel (Test) » doivent l'attribuer une nouvelle fois | Rien à faire, vois [Set jaksam weapon wheel](/fr/jaksam-inventory/functions/client/set-jaksam-weapon-wheel) |
+| La [roue d'usage rapide](/fr/jaksam-inventory/guides/quick-use-wheel) est activée, mais personne ne la voit tant qu'il n'attribue pas une touche ou n'utilise pas la roue des armes jaksam | Décoche **Paramètres** → **Roue d'usage rapide** → **Activer la roue d'usage rapide** |
+
+Les [vrais objets au sol](/fr/jaksam-inventory/guides/items-on-the-ground) restent désactivés sur les serveurs qui se mettent à jour, et sont activés sur les nouvelles installations.
+
 ## Passer de 1.27 ou plus ancienne à 1.28
 
 Tu ne le fais qu'une seule fois. Ensuite, chaque mise à jour est la version simple ci-dessus.

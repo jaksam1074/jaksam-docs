@@ -6,6 +6,8 @@ icon: "circle-dot"
 
 Aktiviert oder deaktiviert das Waffenrad und zugehörige Waffeneinstellungen. Nützlich für Minigames, in denen du das GTA-5-Waffenrad willst.
 
+Das ist das Waffenrad von **GTA 5**, das die Waffen dem Inventar entzieht. Das jaksam-Waffenrad, mit einem Sektor pro Waffenklasse und den Waffen aus dem Inventar, wird unter **Einstellungen** → **Waffen** → **Waffenrad aktivieren** eingeschaltet und mit [Set jaksam weapon wheel](/de/jaksam-inventory/functions/client/set-jaksam-weapon-wheel) gesteuert.
+
 <Warning>
   Diese Funktion verhindert die Nutzung von Waffen aus dem Inventar, sie ist hauptsächlich für FFA-Minigames gedacht.
 </Warning>
