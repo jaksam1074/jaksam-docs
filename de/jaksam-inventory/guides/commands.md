@@ -7,7 +7,7 @@ description: "Vollständige Liste der Admin-Befehle zur Verwaltung von Items, In
 # Admin-Befehle
 
 <Note>
-  Alle Admin-Befehle benötigen die **ACE-Berechtigung**. Nutze `/inventory`, um zu prüfen, ob du sie hast.
+  Alle Admin-Befehle benötigen die **ACE-Berechtigung**. Nutze `/inventory`, um zu prüfen, ob du die volle Berechtigung hast. Um dem Team nur einzelne Befehle zu geben, siehe [Berechtigungen für einzelne Befehle](/de/jaksam-inventory/guides/admin-inventory#zugriff-des-teams-auf-einzelne-befehle).
 </Note>
 
 ## `/inventory`
@@ -85,10 +85,10 @@ Entfernt alle Items aus einem Inventar. Ist `inventoryId` leer, wird dein eigene
 
 ## `/openinventory`
 
-Öffnet das Inventar eines anderen Spielers.
+Öffnet das Inventar eines anderen Spielers, online oder offline, um es anzusehen und Gegenstände zu verschieben. Volle Admins können auch jedes Inventar über seine ID öffnen, zum Beispiel ein Lager.
 
-<ParamField path="targetPlayerId" type="number" required>
-  ID des Spielers, dessen Inventar geöffnet werden soll
+<ParamField path="target" type="number | string" required>
+  Server-ID eines Spielers, der online ist, oder die Charakter-Kennung eines Spielers, online oder offline
 </ParamField>
 
 ```bash

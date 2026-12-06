@@ -7,7 +7,7 @@ description: "Lista completa de comandos de admin para gestionar ítems, inventa
 # Comandos de Admin
 
 <Note>
-  Todos los comandos de admin requieren **permiso ACE**. Usa `/inventory` para comprobar si lo tienes.
+  Todos los comandos de admin requieren **permiso ACE**. Usa `/inventory` para comprobar si tienes el completo. Para dar al staff solo algunos comandos, mira [permisos por comando](/es/jaksam-inventory/guides/admin-inventory#acceso-del-staff-a-comandos-sueltos).
 </Note>
 
 ## `/inventory`
@@ -85,10 +85,10 @@ Elimina todos los ítems de un inventario. Si `inventoryId` está vacío, limpia
 
 ## `/openinventory`
 
-Abre el inventario de otro jugador.
+Abre el inventario de otro jugador, conectado o no, para verlo y mover sus objetos. Los administradores completos también pueden abrir cualquier inventario por su ID, como un almacén.
 
-<ParamField path="targetPlayerId" type="number" required>
-  ID del jugador cuyo inventario se va a abrir
+<ParamField path="target" type="number | string" required>
+  ID de servidor de un jugador conectado, o el identificador de personaje de un jugador conectado o desconectado
 </ParamField>
 
 ```bash
