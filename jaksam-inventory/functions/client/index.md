@@ -39,3 +39,5 @@ This script works with other popular inventory systems, like es_extended, qb-inv
 | [Is inventory open](/jaksam-inventory/functions/client/is-inventory-open) | Checks if an inventory is currently open |
 | [Set inventory disabled](/jaksam-inventory/functions/client/set-inventory-disabled) | Completely disables or re-enables inventory opening |
 | [Is inventory disabled](/jaksam-inventory/functions/client/is-inventory-disabled) | Returns whether inventory opening is currently disabled |
+| [Set weapons on body hidden](/jaksam-inventory/functions/client/set-weapons-on-body-hidden) | Hides or shows the player's weapons seen on the body |
+| [Are weapons on body hidden](/jaksam-inventory/functions/client/are-weapons-on-body-hidden) | Returns whether the weapons on the body are hidden |

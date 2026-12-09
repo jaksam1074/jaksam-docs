@@ -58,6 +58,12 @@ N'importe quel objet peut s'afficher sur le corps, une arme pour la placer aille
   Un objet qui a son propre emplacement ne suit plus les règles du dos et de la cuisse ci-dessus : il va toujours là où tu l'as réglé, même si c'est une arme.
 </Note>
 
+## Animaux et tes propres scripts
+
+Les joueurs dont le personnage est un animal n'affichent rien sur le corps.
+
+Pour cacher les armes d'un joueur depuis un autre script, par exemple pendant une cinématique ou dans un magasin de vêtements, utilise l'export [Set weapons on body hidden](/fr/jaksam-inventory/functions/client/set-weapons-on-body-hidden) côté client ou [sa version serveur](/fr/jaksam-inventory/functions/server/set-weapons-on-body-hidden).
+
 ## Pour les serveurs qui se mettent à jour
 
 La fonction est activée dès que la nouvelle version démarre, avec 2 armes longues dans le dos. Si ton serveur affiche déjà les armes sur le corps avec un autre script, décoche **Montrer armes et équipement sur le corps** pour que les joueurs ne les voient pas en double.

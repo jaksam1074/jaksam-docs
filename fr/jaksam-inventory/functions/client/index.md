@@ -39,3 +39,5 @@ Ce script fonctionne avec d'autres systèmes d'inventaire populaires, comme es_e
 | [Is inventory open](/fr/jaksam-inventory/functions/client/is-inventory-open) | Vérifie si un inventaire est actuellement ouvert |
 | [Set inventory disabled](/fr/jaksam-inventory/functions/client/set-inventory-disabled) | Désactive ou réactive entièrement l'ouverture de l'inventaire |
 | [Is inventory disabled](/fr/jaksam-inventory/functions/client/is-inventory-disabled) | Renvoie si l'ouverture de l'inventaire est actuellement désactivée |
+| [Set weapons on body hidden](/fr/jaksam-inventory/functions/client/set-weapons-on-body-hidden) | Cache ou affiche les armes visibles sur le corps du joueur |
+| [Are weapons on body hidden](/fr/jaksam-inventory/functions/client/are-weapons-on-body-hidden) | Indique si les armes sur le corps sont cachées |

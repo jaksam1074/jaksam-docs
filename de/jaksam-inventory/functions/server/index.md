@@ -44,3 +44,5 @@ Dieses Script funktioniert mit anderen beliebten Inventarsystemen wie es_extende
 | [Set inventory max weight](/de/jaksam-inventory/functions/server/set-inventory-max-weight) | Setzt die maximale Gewichtskapazität für ein Inventar |
 | [Set item metadata in slot](/de/jaksam-inventory/functions/server/set-item-metadata-in-slot) | Aktualisiert die Metadaten eines Items in einem Slot |
 | [Set durability](/de/jaksam-inventory/functions/server/set-durability) | Setzt den Haltbarkeitswert eines Items in einem Slot |
+| [Set weapons on body hidden](/de/jaksam-inventory/functions/server/set-weapons-on-body-hidden) | Versteckt oder zeigt die am Körper sichtbaren Waffen eines Spielers |
+| [Are weapons on body hidden](/de/jaksam-inventory/functions/server/are-weapons-on-body-hidden) | Gibt zurück, ob die Waffen am Körper versteckt sind |

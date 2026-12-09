@@ -58,6 +58,12 @@ Any item can show on the body, a weapon to move it somewhere else or a normal it
   An item with its own spot no longer follows the back and thigh rules above: it always goes where you set it, also when it is a weapon.
 </Note>
 
+## Animals and your own scripts
+
+Players whose character is an animal show nothing on the body.
+
+To hide a player's weapons from another script, for example during a cutscene or inside a clothing shop, use the export [Set weapons on body hidden](/jaksam-inventory/functions/client/set-weapons-on-body-hidden) on the client or [its server version](/jaksam-inventory/functions/server/set-weapons-on-body-hidden).
+
 ## For servers that update
 
 The feature is on as soon as the new version starts, with 2 long guns on the back. If your server already shows weapons on the body with another script, untick **Show weapons and gear on the body** so players don't see them twice.

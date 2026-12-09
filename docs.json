@@ -474,7 +474,9 @@
                           "jaksam-inventory/functions/client/get-vehicle-inventory-limits",
                           "jaksam-inventory/functions/client/is-inventory-open",
                           "jaksam-inventory/functions/client/set-inventory-disabled",
-                          "jaksam-inventory/functions/client/is-inventory-disabled"
+                          "jaksam-inventory/functions/client/is-inventory-disabled",
+                          "jaksam-inventory/functions/client/set-weapons-on-body-hidden",
+                          "jaksam-inventory/functions/client/are-weapons-on-body-hidden"
                         ]
                       },
                       {
@@ -521,7 +523,9 @@
                           "jaksam-inventory/functions/server/save-dirty-inventory",
                           "jaksam-inventory/functions/server/set-inventory-max-weight",
                           "jaksam-inventory/functions/server/set-item-metadata-in-slot",
-                          "jaksam-inventory/functions/server/set-durability"
+                          "jaksam-inventory/functions/server/set-durability",
+                          "jaksam-inventory/functions/server/set-weapons-on-body-hidden",
+                          "jaksam-inventory/functions/server/are-weapons-on-body-hidden"
                         ]
                       }
                     ]
@@ -1807,7 +1811,9 @@
                           "de/jaksam-inventory/functions/client/get-vehicle-inventory-limits",
                           "de/jaksam-inventory/functions/client/is-inventory-open",
                           "de/jaksam-inventory/functions/client/set-inventory-disabled",
-                          "de/jaksam-inventory/functions/client/is-inventory-disabled"
+                          "de/jaksam-inventory/functions/client/is-inventory-disabled",
+                          "de/jaksam-inventory/functions/client/set-weapons-on-body-hidden",
+                          "de/jaksam-inventory/functions/client/are-weapons-on-body-hidden"
                         ]
                       },
                       {
@@ -1854,7 +1860,9 @@
                           "de/jaksam-inventory/functions/server/save-dirty-inventory",
                           "de/jaksam-inventory/functions/server/set-inventory-max-weight",
                           "de/jaksam-inventory/functions/server/set-item-metadata-in-slot",
-                          "de/jaksam-inventory/functions/server/set-durability"
+                          "de/jaksam-inventory/functions/server/set-durability",
+                          "de/jaksam-inventory/functions/server/set-weapons-on-body-hidden",
+                          "de/jaksam-inventory/functions/server/are-weapons-on-body-hidden"
                         ]
                       }
                     ]
@@ -3140,7 +3148,9 @@
                           "es/jaksam-inventory/functions/client/get-vehicle-inventory-limits",
                           "es/jaksam-inventory/functions/client/is-inventory-open",
                           "es/jaksam-inventory/functions/client/set-inventory-disabled",
-                          "es/jaksam-inventory/functions/client/is-inventory-disabled"
+                          "es/jaksam-inventory/functions/client/is-inventory-disabled",
+                          "es/jaksam-inventory/functions/client/set-weapons-on-body-hidden",
+                          "es/jaksam-inventory/functions/client/are-weapons-on-body-hidden"
                         ]
                       },
                       {
@@ -3187,7 +3197,9 @@
                           "es/jaksam-inventory/functions/server/save-dirty-inventory",
                           "es/jaksam-inventory/functions/server/set-inventory-max-weight",
                           "es/jaksam-inventory/functions/server/set-item-metadata-in-slot",
-                          "es/jaksam-inventory/functions/server/set-durability"
+                          "es/jaksam-inventory/functions/server/set-durability",
+                          "es/jaksam-inventory/functions/server/set-weapons-on-body-hidden",
+                          "es/jaksam-inventory/functions/server/are-weapons-on-body-hidden"
                         ]
                       }
                     ]
@@ -4473,7 +4485,9 @@
                           "fr/jaksam-inventory/functions/client/get-vehicle-inventory-limits",
                           "fr/jaksam-inventory/functions/client/is-inventory-open",
                           "fr/jaksam-inventory/functions/client/set-inventory-disabled",
-                          "fr/jaksam-inventory/functions/client/is-inventory-disabled"
+                          "fr/jaksam-inventory/functions/client/is-inventory-disabled",
+                          "fr/jaksam-inventory/functions/client/set-weapons-on-body-hidden",
+                          "fr/jaksam-inventory/functions/client/are-weapons-on-body-hidden"
                         ]
                       },
                       {
@@ -4520,7 +4534,9 @@
                           "fr/jaksam-inventory/functions/server/save-dirty-inventory",
                           "fr/jaksam-inventory/functions/server/set-inventory-max-weight",
                           "fr/jaksam-inventory/functions/server/set-item-metadata-in-slot",
-                          "fr/jaksam-inventory/functions/server/set-durability"
+                          "fr/jaksam-inventory/functions/server/set-durability",
+                          "fr/jaksam-inventory/functions/server/set-weapons-on-body-hidden",
+                          "fr/jaksam-inventory/functions/server/are-weapons-on-body-hidden"
                         ]
                       }
                     ]

@@ -58,6 +58,12 @@ Jeder Gegenstand kann am Körper zu sehen sein, eine Waffe, um sie woanders hinz
   Ein Gegenstand mit eigenem Platz folgt nicht mehr den Regeln für Rücken und Oberschenkel oben: er kommt immer dorthin, wo du ihn eingestellt hast, auch wenn er eine Waffe ist.
 </Note>
 
+## Tiere und deine eigenen Skripte
+
+Spieler, deren Charakter ein Tier ist, zeigen nichts am Körper.
+
+Um die Waffen eines Spielers aus einem anderen Skript zu verstecken, zum Beispiel während einer Zwischensequenz oder in einem Kleidungsladen, nutze den Export [Set weapons on body hidden](/de/jaksam-inventory/functions/client/set-weapons-on-body-hidden) auf dem Client oder [seine Server-Version](/de/jaksam-inventory/functions/server/set-weapons-on-body-hidden).
+
 ## Für Server, die aktualisieren
 
 Die Funktion ist an, sobald die neue Version startet, mit 2 Langwaffen auf dem Rücken. Wenn dein Server Waffen schon mit einem anderen Script am Körper zeigt, entferne den Haken bei **Waffen und Ausrüstung am Körper zeigen**, damit Spieler sie nicht doppelt sehen.
