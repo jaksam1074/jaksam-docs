@@ -24,6 +24,19 @@ end
 
 </CodeGroup>
 
+### Which inventory ID to pass
+
+| Inventory | ID | Where to get it |
+| --- | --- | --- |
+| Player | `1` | The player's server ID, `source` in a server event or command |
+| Stash from your script | `police_evidence` | The `id` you passed to [Register stash](/jaksam-inventory/functions/server/register-stash), or the value it returns |
+| Stash created in game | `stash_42ABC` | The `id` column of the `jaksam_inventory_stashes` table |
+| Vehicle trunk or glovebox | `vehicle:abc_123:...:trunk` | [Get inventory ID from plate](/jaksam-inventory/functions/server/get-inventory-id-from-plate) with the plate and `"trunk"` or `"glovebox"` |
+
+<Warning>
+  Do not write a vehicle ID by hand: it holds the plate in its saved form and the model hash. Always get it from the plate with Get inventory ID from plate, it also works when the vehicle is in a garage.
+</Warning>
+
 ### Parameters
 
 | Name | Data Type | Description |

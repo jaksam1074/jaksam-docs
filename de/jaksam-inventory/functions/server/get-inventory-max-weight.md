@@ -24,6 +24,19 @@ end
 
 </CodeGroup>
 
+### Welche Inventar-ID übergeben
+
+| Inventar | ID | Woher du sie bekommst |
+| --- | --- | --- |
+| Spieler | `1` | Die Server-ID des Spielers, `source` in einem Server-Event oder Befehl |
+| Stash aus deinem Script | `police_evidence` | Die `id`, die du an [Register stash](/de/jaksam-inventory/functions/server/register-stash) übergeben hast, oder der Wert, den es zurückgibt |
+| Im Spiel erstellter Stash | `stash_42ABC` | Die Spalte `id` der Tabelle `jaksam_inventory_stashes` |
+| Kofferraum oder Handschuhfach | `vehicle:abc_123:...:trunk` | [Get inventory ID from plate](/de/jaksam-inventory/functions/server/get-inventory-id-from-plate) mit dem Kennzeichen und `"trunk"` oder `"glovebox"` |
+
+<Warning>
+  Schreibe eine Fahrzeug-ID nicht von Hand: Sie enthält das Kennzeichen in gespeicherter Form und den Modell-Hash. Hole sie immer über das Kennzeichen mit Get inventory ID from plate, das funktioniert auch, wenn das Fahrzeug in einer Garage steht.
+</Warning>
+
 ### Parameter
 
 | Name | Datentyp | Beschreibung |

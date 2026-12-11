@@ -28,6 +28,40 @@ end
 
 </CodeGroup>
 
+### Qué ID de inventario pasar
+
+| Inventario | ID | De dónde sacarlo |
+| --- | --- | --- |
+| Jugador | `1` | El ID de servidor del jugador, `source` en un evento o comando del servidor |
+| Stash de tu script | `police_evidence` | El `id` que pasaste a [Register stash](/es/jaksam-inventory/functions/server/register-stash), o el valor que devuelve |
+| Stash creado en el juego | `stash_42ABC` | La columna `id` de la tabla `jaksam_inventory_stashes` |
+| Maletero o guantera | `vehicle:abc_123:...:trunk` | [Get inventory ID from plate](/es/jaksam-inventory/functions/server/get-inventory-id-from-plate) con la matrícula y `"trunk"` o `"glovebox"` |
+
+<Warning>
+  No escribas a mano el ID de un vehículo: contiene la matrícula en su forma guardada y el hash del modelo. Sácalo siempre de la matrícula con Get inventory ID from plate, funciona también cuando el vehículo está en un garaje.
+</Warning>
+
+### Ejemplo completo
+
+Un comando de admin que cambia solo el maletero del vehículo en el que estás sentado. Los demás vehículos mantienen su maletero.
+
+```lua
+-- /trunksize 200 60: peso máximo 200 y 60 slots solo para este maletero
+RegisterCommand("trunksize", function(source, args)
+    -- El vehículo en el que está sentado el jugador
+    local vehicle = GetVehiclePedIsIn(GetPlayerPed(source), false)
+    if vehicle == 0 then return end
+
+    -- El ID del inventario del maletero, a partir de la matrícula
+    local plate = GetVehicleNumberPlateText(vehicle)
+    local trunkId = exports['jaksam_inventory']:getInventoryIdFromPlate(plate, "trunk")
+    if not trunkId then return end
+
+    exports['jaksam_inventory']:setInventoryMaxWeight(trunkId, tonumber(args[1]))
+    exports['jaksam_inventory']:setInventoryMaxSlots(trunkId, tonumber(args[2]))
+end, true)
+```
+
 ### Parámetros
 
 | Nombre | Tipo de dato | Descripción |

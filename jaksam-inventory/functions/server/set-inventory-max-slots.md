@@ -28,6 +28,40 @@ end
 
 </CodeGroup>
 
+### Which inventory ID to pass
+
+| Inventory | ID | Where to get it |
+| --- | --- | --- |
+| Player | `1` | The player's server ID, `source` in a server event or command |
+| Stash from your script | `police_evidence` | The `id` you passed to [Register stash](/jaksam-inventory/functions/server/register-stash), or the value it returns |
+| Stash created in game | `stash_42ABC` | The `id` column of the `jaksam_inventory_stashes` table |
+| Vehicle trunk or glovebox | `vehicle:abc_123:...:trunk` | [Get inventory ID from plate](/jaksam-inventory/functions/server/get-inventory-id-from-plate) with the plate and `"trunk"` or `"glovebox"` |
+
+<Warning>
+  Do not write a vehicle ID by hand: it holds the plate in its saved form and the model hash. Always get it from the plate with Get inventory ID from plate, it also works when the vehicle is in a garage.
+</Warning>
+
+### Full example
+
+An admin command that changes only the trunk of the vehicle you are sitting in. Every other vehicle keeps its trunk.
+
+```lua
+-- /trunksize 200 60: max weight 200 and 60 slots for this trunk only
+RegisterCommand("trunksize", function(source, args)
+    -- The vehicle the player is sitting in
+    local vehicle = GetVehiclePedIsIn(GetPlayerPed(source), false)
+    if vehicle == 0 then return end
+
+    -- The trunk inventory ID, from the plate
+    local plate = GetVehicleNumberPlateText(vehicle)
+    local trunkId = exports['jaksam_inventory']:getInventoryIdFromPlate(plate, "trunk")
+    if not trunkId then return end
+
+    exports['jaksam_inventory']:setInventoryMaxWeight(trunkId, tonumber(args[1]))
+    exports['jaksam_inventory']:setInventoryMaxSlots(trunkId, tonumber(args[2]))
+end, true)
+```
+
 ### Parameters
 
 | Name | Data Type | Description |
