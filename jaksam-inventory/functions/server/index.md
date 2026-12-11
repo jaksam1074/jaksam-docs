@@ -29,6 +29,8 @@ This script works with other popular inventory systems, like es_extended, qb-inv
 | [Create inventory](/jaksam-inventory/functions/server/create-inventory) | Creates a new inventory in database and/or memory |
 | [Force open inventory](/jaksam-inventory/functions/server/force-open-inventory) | Forces an inventory open for a specific player |
 | [Get inventory](/jaksam-inventory/functions/server/get-inventory) | Gets complete data about an inventory |
+| [Get inventory max weight](/jaksam-inventory/functions/server/get-inventory-max-weight) | Returns the maximum weight of an inventory |
+| [Get inventory max slots](/jaksam-inventory/functions/server/get-inventory-max-slots) | Returns the number of slots of an inventory |
 | [Get item from slot](/jaksam-inventory/functions/server/get-item-from-slot) | Gets an item from a specific slot |
 | [Get item by name](/jaksam-inventory/functions/server/get-item-by-name) | Gets the first item found by name |
 | [Get items by name](/jaksam-inventory/functions/server/get-items-by-name) | Gets all items found by name |
@@ -43,6 +45,7 @@ This script works with other popular inventory systems, like es_extended, qb-inv
 | [Save dirty inventories](/jaksam-inventory/functions/server/save-dirty-inventories) | Saves all modified inventories to the database |
 | [Save dirty inventory](/jaksam-inventory/functions/server/save-dirty-inventory) | Saves a specific inventory to the database |
 | [Set inventory max weight](/jaksam-inventory/functions/server/set-inventory-max-weight) | Sets the maximum weight capacity for an inventory |
+| [Set inventory max slots](/jaksam-inventory/functions/server/set-inventory-max-slots) | Sets the maximum number of slots for an inventory |
 | [Set item metadata in slot](/jaksam-inventory/functions/server/set-item-metadata-in-slot) | Updates the metadata of an item in a slot |
 | [Set durability](/jaksam-inventory/functions/server/set-durability) | Sets the durability value of an item in a slot |
 | [Set weapons on body hidden](/jaksam-inventory/functions/server/set-weapons-on-body-hidden) | Hides or shows a player's weapons seen on the body |

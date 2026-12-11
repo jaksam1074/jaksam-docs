@@ -29,6 +29,8 @@ Este script funciona con otros sistemas de inventario populares, como es_extende
 | [Create inventory](/es/jaksam-inventory/functions/server/create-inventory) | Crea un nuevo inventario en la base de datos y/o en memoria |
 | [Force open inventory](/es/jaksam-inventory/functions/server/force-open-inventory) | Fuerza la apertura de un inventario para un jugador específico |
 | [Get inventory](/es/jaksam-inventory/functions/server/get-inventory) | Obtiene los datos completos de un inventario |
+| [Get inventory max weight](/es/jaksam-inventory/functions/server/get-inventory-max-weight) | Devuelve el peso máximo de un inventario |
+| [Get inventory max slots](/es/jaksam-inventory/functions/server/get-inventory-max-slots) | Devuelve el número de slots de un inventario |
 | [Get item from slot](/es/jaksam-inventory/functions/server/get-item-from-slot) | Obtiene un ítem de un slot específico |
 | [Get item by name](/es/jaksam-inventory/functions/server/get-item-by-name) | Obtiene el primer ítem encontrado por nombre |
 | [Get items by name](/es/jaksam-inventory/functions/server/get-items-by-name) | Obtiene todos los ítems encontrados por nombre |
@@ -43,6 +45,7 @@ Este script funciona con otros sistemas de inventario populares, como es_extende
 | [Save dirty inventories](/es/jaksam-inventory/functions/server/save-dirty-inventories) | Guarda todos los inventarios modificados en la base de datos |
 | [Save dirty inventory](/es/jaksam-inventory/functions/server/save-dirty-inventory) | Guarda un inventario específico en la base de datos |
 | [Set inventory max weight](/es/jaksam-inventory/functions/server/set-inventory-max-weight) | Establece la capacidad máxima de peso de un inventario |
+| [Set inventory max slots](/es/jaksam-inventory/functions/server/set-inventory-max-slots) | Establece el número máximo de slots de un inventario |
 | [Set item metadata in slot](/es/jaksam-inventory/functions/server/set-item-metadata-in-slot) | Actualiza la metadata de un ítem en un slot |
 | [Set durability](/es/jaksam-inventory/functions/server/set-durability) | Establece el valor de durabilidad de un ítem en un slot |
 | [Set weapons on body hidden](/es/jaksam-inventory/functions/server/set-weapons-on-body-hidden) | Oculta o muestra las armas visibles en el cuerpo de un jugador |

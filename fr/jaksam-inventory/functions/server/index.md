@@ -29,6 +29,8 @@ Ce script fonctionne avec d'autres systèmes d'inventaire populaires, comme es_e
 | [Create inventory](/fr/jaksam-inventory/functions/server/create-inventory) | Crée un nouvel inventaire en base de données et/ou en mémoire |
 | [Force open inventory](/fr/jaksam-inventory/functions/server/force-open-inventory) | Force l'ouverture d'un inventaire pour un joueur spécifique |
 | [Get inventory](/fr/jaksam-inventory/functions/server/get-inventory) | Récupère toutes les données d'un inventaire |
+| [Get inventory max weight](/fr/jaksam-inventory/functions/server/get-inventory-max-weight) | Retourne le poids maximal d'un inventaire |
+| [Get inventory max slots](/fr/jaksam-inventory/functions/server/get-inventory-max-slots) | Retourne le nombre de slots d'un inventaire |
 | [Get item from slot](/fr/jaksam-inventory/functions/server/get-item-from-slot) | Récupère un item depuis un slot spécifique |
 | [Get item by name](/fr/jaksam-inventory/functions/server/get-item-by-name) | Récupère le premier item trouvé par son nom |
 | [Get items by name](/fr/jaksam-inventory/functions/server/get-items-by-name) | Récupère tous les items trouvés par leur nom |
@@ -43,6 +45,7 @@ Ce script fonctionne avec d'autres systèmes d'inventaire populaires, comme es_e
 | [Save dirty inventories](/fr/jaksam-inventory/functions/server/save-dirty-inventories) | Sauvegarde tous les inventaires modifiés dans la base de données |
 | [Save dirty inventory](/fr/jaksam-inventory/functions/server/save-dirty-inventory) | Sauvegarde un inventaire spécifique dans la base de données |
 | [Set inventory max weight](/fr/jaksam-inventory/functions/server/set-inventory-max-weight) | Définit la capacité de poids maximale d'un inventaire |
+| [Set inventory max slots](/fr/jaksam-inventory/functions/server/set-inventory-max-slots) | Définit le nombre maximal de slots d'un inventaire |
 | [Set item metadata in slot](/fr/jaksam-inventory/functions/server/set-item-metadata-in-slot) | Met à jour les métadonnées d'un item dans un slot |
 | [Set durability](/fr/jaksam-inventory/functions/server/set-durability) | Définit la valeur de durabilité d'un item dans un slot |
 | [Set weapons on body hidden](/fr/jaksam-inventory/functions/server/set-weapons-on-body-hidden) | Cache ou affiche les armes visibles sur le corps d'un joueur |
